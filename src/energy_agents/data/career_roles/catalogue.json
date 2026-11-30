@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "snapshot_date": "2026-11-14",
-  "listing_count": 58,
+  "snapshot_date": "2026-11-30",
+  "listing_count": 59,
   "role_count": 54,
-  "extraction_note": "54 neutral role contracts were synthesized from 58 public or user-supplied role descriptions. Employer names, source URLs, original listing identifiers, original titles, departments, locations and document hashes are omitted. The neutral source index records coverage and deduplication, not publicly verifiable source attribution. Full descriptions are not redistributed.",
+  "extraction_note": "54 neutral role contracts were synthesized from 59 public or user-supplied role descriptions. Employer names, source URLs, original listing identifiers, original titles, departments, locations and document hashes are omitted. The neutral source index records coverage and deduplication, not publicly verifiable source attribution. Full descriptions are not redistributed.",
   "normalization_notes": [
     "Three Procurement Intern postings share responsibilities and map to one procurement assistant.",
-    "Two equivalent forward-deployed engineering descriptions map to one applied AI role.",
+    "Two general forward-deployed engineering descriptions and one development-platform specialization share the applied AI delivery role.",
     "Two language variants of customer support map to one role with their combined installation and L2 support scope.",
     "Intern and working-student postings become supervised assistant agents; geography and employer brands are not agent identities.",
     "The two IoT product-lead roles remain distinct: the combined role includes agent-platform foundation responsibilities.",
@@ -303,6 +303,11 @@
       "id": "role_source_058",
       "title": "Energy Markets and Regulatory Policy Director",
       "agent_id": "career_energy_markets_regulatory_policy_director"
+    },
+    {
+      "id": "role_source_059",
+      "title": "Applied AI Forward-Deployed Engineer",
+      "agent_id": "career_forward_deployed_engineer"
     }
   ],
   "roles": [
@@ -471,7 +476,8 @@
       "responsibilities": [
         "Prioritize builder studio and orchestration capabilities",
         "Specify developer APIs evaluation and observability",
-        "Translate field feedback into adoption priorities"
+        "Translate field feedback into adoption priorities",
+        "Turn delivery-team blockers into reusable onboarding, persona and skill improvements with named owners"
       ],
       "required_inputs": [
         "developer_personas",
@@ -941,7 +947,11 @@
       "responsibilities": [
         "Clarify operational problems with customers",
         "Specify prototypes data integration and feedback loops",
-        "Extract reusable patterns for product teams"
+        "Extract reusable patterns for product teams",
+        "Embed with a delivery team from a scoped coding pilot through a decision on production adoption",
+        "Design self-service onboarding, versioned personas and skills, and shared APIs with token accounting",
+        "Route code proposals through peer review and CI, then turn field feedback into platform improvements",
+        "Coach embedded engineers to reproduce failures and take ownership of the workflow"
       ],
       "required_inputs": [
         "customer_brief",
@@ -956,19 +966,25 @@
       "review_checks": [
         "Define measurable success and integration boundaries",
         "Document data limitations and failure handling",
-        "Distinguish proposed rollout from a deployed solution"
+        "Distinguish proposed rollout from a deployed solution",
+        "Check SSO or OAuth scopes, network reachability and deployment constraints against the API contract",
+        "Review context, tool access, missing usage and per-team allowance before expanding a pilot"
       ],
       "kpis": [
         "pilot_kpi_coverage",
-        "reusable_solution_patterns"
+        "reusable_solution_patterns",
+        "tokens_per_reviewed_change",
+        "time_to_first_reviewed_change"
       ],
       "handoffs": [
         "career_full_stack_ai_engineer",
-        "career_ai_production_engineer"
+        "career_ai_production_engineer",
+        "career_ai_workbench_product_lead"
       ],
       "listing_ids": [
         "role_source_017",
-        "role_source_018"
+        "role_source_018",
+        "role_source_059"
       ],
       "authority": "advisory_only",
       "source_basis": "Original generic synthesis of public role responsibilities; agent design is an interpretation. Identifying source metadata is omitted."
@@ -2004,7 +2020,8 @@
       "responsibilities": [
         "Design application APIs data flows and AI workflows",
         "Specify prototypes integration tests and rollout steps",
-        "Identify reusable components and support requirements"
+        "Identify reusable components and support requirements",
+        "Review proposed patches against typed service contracts and trace blocking findings to changed files"
       ],
       "required_inputs": [
         "application_requirements",
@@ -2019,7 +2036,8 @@
       "review_checks": [
         "Test deterministic behavior alongside model evaluation",
         "Cover authentication data boundaries and rollback",
-        "Label generated code proposals as unexecuted until checked"
+        "Label generated code proposals as unexecuted until checked",
+        "Separate requested changes and CI checks to run from verified test evidence"
       ],
       "kpis": [
         "acceptance_test_coverage",

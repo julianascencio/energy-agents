@@ -78,6 +78,15 @@ The offline solar O&M copilot case is synthetic and scripted. Accepted plans are
 structurally validated proposals, not deployed systems or verified business results.
 See the [agent guide and live LLM setup](docs/sphinx/source/forward_deployed.rst).
 
+The **agentic development platform pilot** gives a delivery lead and a full-stack
+reviewer one token budget. It produces an onboarding manifest, findings tied to
+changed files, an engineering handoff and a backlog item for the AI Workbench
+Product Lead. Run the synthetic PV code-review example from this checkout.
+
+```bash
+python examples/delivery/plot_development_platform_pilot.py
+```
+
 ## Professional role agents: PV operations
 
 The first role team combines **Performance Engineer, Reliability Engineer,
@@ -114,7 +123,7 @@ catalogue also includes roles still at the design stage.
 
 ## Public-career role agents
 
-**54 generic agents cover 58 public role descriptions** reviewed through 14 November
+**54 generic agents cover 59 public role descriptions** reviewed through 30 November
 2026. They span AI engineering and delivery, data and IoT platforms,
 energy operations, sales, finance, IT, governance, marketing, strategy, HR and legal
 support. Repeated procurement, FDE and translated support listings share agents.

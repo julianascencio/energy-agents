@@ -1,7 +1,7 @@
 Public-career role agents
 ====================================================================================================
 
-Research through 14 November 2026 covered **58 public role descriptions**, represented
+Research through 30 November 2026 covered **59 public role descriptions**, represented
 by **54 generic agent contracts** across AI, data, energy operations, commercial,
 finance, IT, security, marketing, strategy, HR and legal support.
 
@@ -18,9 +18,10 @@ qualifications. Intern and working-student roles become supervised assistants.
 Coverage and normalization
 ----------------------------------------------------------------------------------------------------
 
-Three procurement listings map to one procurement agent; two equivalent
-forward-deployed engineering listings map to one applied AI agent; two language
-variants of customer support map to one agent covering their combined scope.
+Three procurement listings map to one procurement agent. Two general
+forward-deployed engineering listings and a development-platform specialization
+share one applied AI role. Two language variants of customer support share one agent.
+The platform specialization has a runnable :doc:`delivery pilot <forward_deployed>`.
 The two IoT product-lead roles remain separate because one also owns shared agent
 platform capabilities. No listed opening is omitted.
 

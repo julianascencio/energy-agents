@@ -23,6 +23,10 @@ class ChatCompletionsPlanner:
         self.usage = []
 
     def next_action(self, context):
+        return self.next_action_with_usage(context, None)
+
+    def next_action_with_usage(self, context, record_usage):
+        """Report usage for this response before decoding its proposed action."""
         key = os.environ.get(self.api_key_env)
         if not key:
             raise ValueError(f"Missing {self.api_key_env}")
@@ -51,7 +55,10 @@ class ChatCompletionsPlanner:
         )
         with urlopen(request, timeout=self.timeout) as response:
             payload = json.load(response)
-        self.usage.append(payload.get("usage"))
+        usage = payload.get("usage")
+        self.usage.append(usage)
+        if record_usage is not None:
+            record_usage(usage)
         return json.loads(payload["choices"][0]["message"]["content"])
 
 
