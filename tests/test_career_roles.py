@@ -28,19 +28,19 @@ def test_complete_dated_listing_mapping_and_deliberate_deduplication():
         "extraction_note", "normalization_notes", "listings", "roles",
     }
     assert cat["schema_version"] == 2
-    assert cat["snapshot_date"] == "2026-11-14"
+    assert cat["snapshot_date"] == "2026-11-30"
     assert len(cat["roles"]) == cat["role_count"] == 54
-    assert len(cat["listings"]) == cat["listing_count"] == 58
+    assert len(cat["listings"]) == cat["listing_count"] == 59
     roles = {r["id"]: r for r in cat["roles"]}
     listings = {s["id"]: s for s in cat["listings"]}
-    assert set(listings) == {f"role_source_{i:03d}" for i in range(1, 59)}
+    assert set(listings) == {f"role_source_{i:03d}" for i in range(1, 60)}
     assert all(set(s) == {"id", "title", "agent_id"} for s in listings.values())
     assert all(s["title"] == roles[s["agent_id"]]["title"] for s in listings.values())
     assert "https://" not in json.dumps(cat) and "http://" not in json.dumps(cat)
-    assert len(roles) == 54 and len(listings) == 58
+    assert len(roles) == 54 and len(listings) == 59
     assert len({r["mandate"] for r in roles.values()}) == 54
     mapped = [sid for r in roles.values() for sid in r["listing_ids"]]
-    assert len(mapped) == len(set(mapped)) == 58
+    assert len(mapped) == len(set(mapped)) == 59
     assert set(mapped) == set(listings)
     for role in roles.values():
         for key in ("required_inputs", "deliverables", "responsibilities", "review_checks", "kpis"):
@@ -51,7 +51,7 @@ def test_complete_dated_listing_mapping_and_deliberate_deduplication():
     assert roles["career_procurement_assistant"]["listing_ids"] == [
         "role_source_034", "role_source_035", "role_source_036"
     ]
-    assert roles[ROLE]["listing_ids"] == ["role_source_017", "role_source_018"]
+    assert roles[ROLE]["listing_ids"] == ["role_source_017", "role_source_018", "role_source_059"]
     assert roles["career_customer_support_specialist"]["listing_ids"] == [
         "role_source_052", "role_source_055"
     ]
@@ -250,10 +250,10 @@ def test_cli_exports_every_role_and_lists_ids(tmp_path, capsys):
     main(["--output", str(tmp_path)])
     export = json.loads((tmp_path / "work_plans.json").read_text())
     assert len(export["results"]) == 54
-    assert export["snapshot_listing_count"] == export["selected_listing_count"] == 58
+    assert export["snapshot_listing_count"] == export["selected_listing_count"] == 59
     assert all(r["success"] for r in export["results"])
     main(["--role", ROLE, "--output", str(tmp_path)])
     selected = json.loads((tmp_path / "work_plans.json").read_text())
-    assert len(selected["results"]) == 1 and selected["selected_listing_count"] == 2
+    assert len(selected["results"]) == 1 and selected["selected_listing_count"] == 3
     main(["--list"])
     assert "career_powergrid_expert" in capsys.readouterr().out

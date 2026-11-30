@@ -129,6 +129,8 @@ to their postings. They are not publicly verifiable source citations.
      - :ref:`Quantum Machine Learning Engineer <career_quantum_ml_engineer>`
    * - ``role_source_058``
      - :ref:`Energy Markets and Regulatory Policy Director <career_energy_markets_regulatory_policy_director>`
+   * - ``role_source_059``
+     - :ref:`Applied AI Forward-Deployed Engineer <career_forward_deployed_engineer>`
 
 Role contracts
 ~~~~~~~~~~~~~~
@@ -173,6 +175,10 @@ Responsibilities:
 * Clarify operational problems with customers.
 * Specify prototypes data integration and feedback loops.
 * Extract reusable patterns for product teams.
+* Embed with a delivery team from a scoped coding pilot through a decision on production adoption.
+* Design self-service onboarding, versioned personas and skills, and shared APIs with token accounting.
+* Route code proposals through peer review and CI, then turn field feedback into platform improvements.
+* Coach embedded engineers to reproduce failures and take ownership of the workflow.
 
 Required inputs: ``customer_brief``, ``workflow_map``, ``data_contracts``, ``pilot_kpis``.
 
@@ -183,10 +189,12 @@ Review checks:
 * Define measurable success and integration boundaries.
 * Document data limitations and failure handling.
 * Distinguish proposed rollout from a deployed solution.
+* Check SSO or OAuth scopes, network reachability and deployment constraints against the API contract.
+* Review context, tool access, missing usage and per-team allowance before expanding a pilot.
 
-Suggested KPIs: ``pilot_kpi_coverage``, ``reusable_solution_patterns``.
+Suggested KPIs: ``pilot_kpi_coverage``, ``reusable_solution_patterns``, ``tokens_per_reviewed_change``, ``time_to_first_reviewed_change``.
 
-Handoffs: :ref:`Full Stack AI Engineer <career_full_stack_ai_engineer>`, :ref:`AI Production Engineer <career_ai_production_engineer>`.
+Handoffs: :ref:`Full Stack AI Engineer <career_full_stack_ai_engineer>`, :ref:`AI Production Engineer <career_ai_production_engineer>`, :ref:`AI Workbench Product Lead <career_ai_workbench_product_lead>`.
 
 .. _career_deployment_coordination_assistant:
 
@@ -332,6 +340,7 @@ Responsibilities:
 * Design application APIs data flows and AI workflows.
 * Specify prototypes integration tests and rollout steps.
 * Identify reusable components and support requirements.
+* Review proposed patches against typed service contracts and trace blocking findings to changed files.
 
 Required inputs: ``application_requirements``, ``api_contracts``, ``data_model``, ``evaluation_criteria``.
 
@@ -342,6 +351,7 @@ Review checks:
 * Test deterministic behavior alongside model evaluation.
 * Cover authentication data boundaries and rollback.
 * Label generated code proposals as unexecuted until checked.
+* Separate requested changes and CI checks to run from verified test evidence.
 
 Suggested KPIs: ``acceptance_test_coverage``, ``reusable_components``, ``deployment_defects``.
 
@@ -387,6 +397,7 @@ Responsibilities:
 * Prioritize builder studio and orchestration capabilities.
 * Specify developer APIs evaluation and observability.
 * Translate field feedback into adoption priorities.
+* Turn delivery-team blockers into reusable onboarding, persona and skill improvements with named owners.
 
 Required inputs: ``developer_personas``, ``use_case_backlog``, ``platform_constraints``, ``adoption_baseline``.
 
