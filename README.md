@@ -17,6 +17,20 @@ Reusable inputs, connectors, domain methods, bounded agent workflows and runnabl
 Documentation links become live after merging and enabling GitHub Pages with the
 **GitHub Actions** source. PR documentation builds are available as workflow artifacts.
 
+## Shared solar and battery connection audit
+
+Compare supplied hybrid schedules at one import/export meter before relying on
+their cash-flow forecasts. The Glenrowan-inspired example is synthetic and
+advisory: it checks battery energy, curtailment, signed valuation error and fees.
+
+```bash
+energy-agents-connection --output outputs/connection
+```
+
+- [Method, assumptions and results](docs/sphinx/source/shared_connection.rst)
+- [Runnable plots and sensitivity table](examples/business/plot_shared_connection.py)
+- [News selection, provenance and case history](docs/cases/2026-12-03-shared-connection.md)
+
 ## Operations and asset management
 
 Ask **where the portfolio is losing money, which evidence is missing and what

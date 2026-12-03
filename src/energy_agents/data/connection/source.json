@@ -1,0 +1,23 @@
+{
+  "classification": "announced_project_not_observed_operation",
+  "reviewed_at": "2026-12-03",
+  "primary_url": "https://www.cimic.com.au/news-and-media/latest-news/pacific-partnerships/2026/glenrowan-bess-project",
+  "primary_publication_date": "2026-11-24",
+  "supplier_primary_url": "https://uk.linkedin.com/company/fluenceenergy",
+  "supplier_date_evidence": "Relative 2d displayed on 3 December; exact date not established from primary page",
+  "technical_news_url": "https://www.energy-storage.news/fluence-to-retrofit-408mwh-ac-coupled-bess-at-victorias-glenrowan-solar-pv-plant-in-australia/",
+  "technical_news_publication_date": "2026-12-01",
+  "supplier_announcement_date_reported_by_secondary": "2026-11-30",
+  "facts": {
+    "planned_bess_mw": 102,
+    "planned_bess_mwh": 408,
+    "solar_ac_mw": 102
+  },
+  "not_publicly_verified": [
+    "connection import/export limits",
+    "dispatch traces",
+    "offtake prices",
+    "realised benefit"
+  ],
+  "interpretation": "Motivation only. No project parameter is used as a model input. A shared connection does not imply the simultaneous export of both asset ratings."
+}
