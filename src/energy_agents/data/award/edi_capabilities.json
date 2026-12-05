@@ -1,0 +1,19 @@
+{
+  "repository": "julianascencio/energy-data-insights",
+  "commit": "c0b71c24cce5cb9244b7d7295cdd40643078c0e4",
+  "inspected_at": "2026-12-05",
+  "path": "data-retrieval/src/energy_data_retrieval/bess_catalogue/catalogue.py",
+  "capabilities": [
+    "stable_id",
+    "validate_record",
+    "validate_catalogue",
+    "build_parquet"
+  ],
+  "execution": false,
+  "adapter": "energy_agents.business.award.edi_context returns packaged metadata only; no dynamic imports or network.",
+  "dependencies": "Core audit: Python >=3.11 standard library only. Upstream catalogue imports pyarrow and pv_catalogue; neither is needed by this audit.",
+  "decision": "Reviewed source enforces project identity, evidence and capacity basis. It does not interpret auction price beta or annual fixed revenue. Reuse existing finance role, orchestrator and digest. No upstream scientific method copied or execution claimed.",
+  "scope": "One current source file plus existing bid and recovery capability catalogues; not a full inventory.",
+  "licensing": "No upstream source vendored; commercial use of upstream code would require checking its licensing.",
+  "source_sha256": "9393c255779be4d04973d2d52aed7f12cbdd68eb2200c1f67865a0afbd95dd84"
+}

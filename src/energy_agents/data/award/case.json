@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "case_id": "brazil-lrcap-20261204-alup-aracati",
+  "currency": "BRL",
+  "classification": "observed_public_auction_rows",
+  "status": "provisional_after_auction",
+  "as_of": "2026-12-05",
+  "sources": {
+    "auction": {
+      "url": "https://leilaopublico.ccee.org.br/LRCAP/ResumoVendedor.aspx?q=YrUpM5RudAXEuTlTUlHoGw%3D%3D",
+      "publisher": "CCEE",
+      "title": "LRCAP 2026 Armazenamento \u2014 proponentes atendidos, POTB2028-15",
+      "publication_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "verified_on": "2026-12-05"
+    },
+    "rule": {
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-normativa-mme-n-136-2026.pdf",
+      "publisher": "MME",
+      "title": "Portaria Normativa 136/2026, consolidated; Annex I Article 2 paragraph 12",
+      "publication_date": "2026-06-03",
+      "event_date": "2026-06-01",
+      "verified_on": "2026-12-05"
+    }
+  },
+  "rows": [
+    {
+      "name": "Aracati B02",
+      "project_id": "SAE.AU.CE.080603-0.01",
+      "source": "auction",
+      "installed_mw": "64.295",
+      "injected_mw": "62.150",
+      "offered_mw": "50.000",
+      "price_brl_per_mw_year": "759114.00",
+      "reported_fixed_brl_year": "42173000.00",
+      "reported_total_brl": "632595000.00",
+      "beta": "0.90",
+      "years": 15
+    },
+    {
+      "name": "Aracati B03",
+      "project_id": "SAE.AU.CE.081082-7.01",
+      "source": "auction",
+      "installed_mw": "110.732",
+      "injected_mw": "106.880",
+      "offered_mw": "90.000",
+      "price_brl_per_mw_year": "762300.00",
+      "reported_fixed_brl_year": "76230000.00",
+      "reported_total_brl": "1143450000.00",
+      "beta": "0.90",
+      "years": 15
+    }
+  ]
+}
