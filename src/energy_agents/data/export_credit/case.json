@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "case_id": "wa-export-credit-synthetic-year",
+  "currency": "AUD",
+  "classification": "synthetic",
+  "eligibility": "unverified",
+  "period_basis": "user_classified_not_time_validated",
+  "horizon": "one synthetic year; no annualization",
+  "as_of": "2026-12-06",
+  "source": {
+    "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/WA-households-to-benefit-from-new-Solar-Export-Rewards-program--20261201",
+    "publisher": "Western Australian Government",
+    "publication_date": "2026-12-01"
+  },
+  "rates_aud_kwh": {
+    "peak": "0.050",
+    "off_peak": "0.015"
+  },
+  "assumed_incremental_cost_aud": "60.00",
+  "exports": [
+    {
+      "id": "peak",
+      "band": "peak",
+      "kwh": "800",
+      "basis": "exported_not_generated"
+    },
+    {
+      "id": "off_peak",
+      "band": "off_peak",
+      "kwh": "3200",
+      "basis": "exported_not_generated"
+    }
+  ]
+}

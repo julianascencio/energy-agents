@@ -1,0 +1,11 @@
+{
+  "repository": "julianascencio/energy-data-insights",
+  "commit": "c0b71c24cce5cb9244b7d7295cdd40643078c0e4",
+  "path": "methods/src/energy_methods/hybrid_dispatch.py",
+  "inspected_on": "2026-12-06",
+  "capability": "simulate_hybrid: hourly MW/MWh balance with renewable-only charging",
+  "execution": false,
+  "adapter": "edi_context returns packaged metadata only",
+  "dependencies": "Core audit uses Python >=3.11 standard library; no EDI dependency",
+  "decision": "Dispatch returns served/curtailed/unserved energy, not approved metered exports or retailer eligibility. Do not equate curtailment with payable export. No suitable upstream tariff function identified in this scoped inspection. Reuse finance role, orchestrator and input digest."
+}

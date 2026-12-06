@@ -1,0 +1,45 @@
+# 6 December 2026 — Solar export bill-credit audit
+
+## Selection and checkpoints
+
+Selected the [WA Government Solar Export Rewards announcement](https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/WA-households-to-benefit-from-new-Solar-Export-Rewards-program--20261201), published 1 December, with a [State of Energy republication on 3 December](https://stateofenergy.wa.gov.au/news/wa-households-to-benefit-from-new-solar-export-rewards-program) and new secondary coverage on 6 December. The event is not relabelled 6 December. Expanded to the permitted seven-day window: this provides public rates and a small, distinct customer-benefit audit, rather than another generic storage project announcement. No trending claim.
+
+The published rates are 5 cents/kWh peak and 1.5 cents/kWh off-peak. Only the rate facts and phased pilot description are used. Direct retrieval of https://www.synergy.net.au/solarexportrewards failed; retailer terms, clock windows, eligibility and connection permissions are not verified. The input contract explicitly keeps these unresolved, accepts user-classified bins and cannot authorize customer enrolment. No guessed tariff clock is implemented.
+
+Compared the [Ofgem 4 December final LDES decision](https://consult.ofgem.gov.uk/energy-generation/ldes-window-1-minded-to-decision/supporting_documents/window-1-ldes-final-decisionpdf): substantive hydro/battery/grid investment news, but the prior inspection found conditional awards and subsequent project-specific implementation/financing requirements; do not model them as guaranteed revenues. The Philippine Resolution 41/2026 source checkpoint still needs complete operative-rule/effectivity verification. The 6 December AI/solar research-review coverage offers no new directly tested customer economics. DSX and TGREDCO remain unimplemented; their previous discovery is not counted as execution.
+
+## Repository and upstream reuse
+
+Refreshed energy-agents main `02130676bf97949840b9bb716457cf6686b097bc` and EDI main `c0b71c24cce5cb9244b7d7295cdd40643078c0e4`; both unchanged. Existing professional-role/EDI-awareness status from the verified checkpoint is reused (#2/#21/#22 merged into main; #3 merged into the professional-role branch). No AGENTS.md found in the fresh checkout. Inspected existing finance/nonfirm tools, orchestrator, case history, gallery and CI; PR35 and PR36 are different unfinished cases and their heads remain unchanged. No duplicate PR is created for either.
+
+Fetched current `methods/src/energy_methods/hybrid_dispatch.py`: `simulate_hybrid` performs MW/MWh balancing, renewable-only charging, and served/curtailed/unserved energy. It cannot certify payable exports. The new bounded `edi_context` adapter exposes only versioned capability metadata; no upstream code or scientific method is copied and no EDI execution claimed. Reuses existing project-finance role, input digest and dependency-aware orchestrator. No new agent.
+
+## Business case and actual reusable capability
+
+Potential buyer: solar installation business or household-energy adviser offering an evidence-backed benefit estimate and bill-credit review. Decision: whether a quoted export-credit benefit reconciles with the rate mix and assumed incremental cost. Commercial willingness to pay, delivery cost and actual customer benefit are unknown. This is a proposed advisory offering, not an enrolment or equipment-sales recommendation.
+
+The reference inputs are synthetic: one year, 800 peak exported kWh and 3,200 off-peak exported kWh, AUD60 incremental monitoring/participation cost (an assumption, not a published fee). Baseline: zero export credit. Correct conditional gross credit: AUD88. An all-peak-rate quote would produce AUD200, an AUD112 overstatement. Conditional net increment: AUD28; break-even incremental cost: AUD88. No annualisation, physical shifting, battery arbitrage, import-bill savings, tax or investment return is inferred. Rates are observed announcement facts; quantities/costs are assumptions; outputs are calculations, not realised savings.
+
+Sensitivity keeps total exports at 4,000 kWh and varies assumed peak share from 0 to 1. Gross credit spans AUD60–200/year and conditional net spans AUD0–140 after the assumed cost. A separate zero-export test demonstrates negative net value. No claim that these allocations are physically achievable.
+
+`data/export_credit/skill.json` version 1.0.0 saves the actual user request, mandates, input contract, allowed/prohibited tools, evidence requirements, handoffs, outputs and acceptance. Evidence -> finance -> full recomputation preserves original input identity. Invalid evidence blocks downstream work. This arithmetic gate is not independent review. Default execution is deterministic and key-free; parity with direct calculation is tested, not claimed as agent superiority. No LLM executed; tokens/model cost/latency unknown.
+
+## Reproduction and publication
+
+```bash
+python -m pip install -e '.[dev,docs,quantum,mcp]' pandas
+python -m pip install --no-deps --require-hashes -r requirements/operations.txt
+energy-agents-export-credit --output outputs/export_credit
+python -m pytest
+ruff check .
+python -m build
+MPLBACKEND=Agg sphinx-build -W --keep-going -b html docs/sphinx/source docs/sphinx/build/html
+```
+
+The core CLI has no third-party dependency. Optional backend tests additionally require the quantum-hybrid extra and CPU torch. Inputs, complete workflow/report, input hash and EDI metadata are exported. Source refresh is manual; no live account, credentials, controls, purchases, contracts or third-party communications are used.
+
+Stable [focused PR lookup](https://github.com/julianascencio/energy-agents/pulls?q=is%3Apr+head%3Acase%2F20261206-export-credit-audit). The numbered PR URL and exact-head hosted check status are recorded in the PR body/provider result after the single source publication. No merge or deployment is implied by validation.
+
+## Local validation
+
+735 tests passed with optional backends installed; no skips (29 new focused tests). Ruff, sdist/wheel build and strict full Sphinx/gallery build passed. Inspected the rendered rate-mix sensitivity plot and generated economic output. Rebuilt the final wheel after the lint correction, verified its module bytes match source, then installed it in an isolated environment without dependencies and reproduced AUD88 gross/AUD28 conditional net. No LLM or field run was performed. Hosted checks remain subject to exact-head verification after publication; no current authorized integration claim or independent approval exists.

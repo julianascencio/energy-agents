@@ -486,3 +486,7 @@ and revenue-sharing payments, sponsor costs and funding gaps. Inspired by CIS
 Tender 12; it does not determine qualification or community support. See
 [the case record](docs/cases/2026-11-28-benefit-sharing.md) and
 [gallery example](examples/business/plot_benefit_sharing.py).
+
+### Solar export bill-credit audit
+
+Run `energy-agents-export-credit` for a conditional synthetic AUD credit audit using published WA rates. Includes rate-mix sensitivity and evidence-bound handoffs; no eligibility or export authority. See [method](docs/sphinx/source/export_credit.rst) and [case history](docs/cases/2026-12-06-export-credit.md).
