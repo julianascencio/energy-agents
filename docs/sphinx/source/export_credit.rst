@@ -8,11 +8,19 @@ change export limits, control equipment or validate a retailer bill.
 
 The `WA Government announcement of 1 December 2026 <https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/WA-households-to-benefit-from-new-Solar-Export-Rewards-program--20261201>`_
 sets out peak credits of AUD0.05/kWh and off-peak credits of AUD0.015/kWh.
-The program is a phased pilot. Customer eligibility and invitation, current terms,
-peak-window allocation, metering and approved export limits remain unresolved.
-The retailer terms could not be retrieved during preparation. This tool therefore
-requires explicitly unverified eligibility and user-classified energy bins.
-It must not be used to approve participation or infer a new export allowance.
+The program is a phased pilot. The `retailer program page
+<https://www.synergy.net.au/Your-home/Solar-battery-and-EV/Solar-Export-Rewards>`_
+was retrieved on 7 December 2026 after earlier access failures. It lists peak
+credits from 3pm to 9pm and off-peak credits from 9pm to 3pm, subject to change.
+It describes invitation, compatible equipment, metering and connectivity criteria;
+this is not evidence that any particular customer qualifies. It also says higher
+export limits are not expected until early to mid 2027 at the earliest.
+
+The linked full terms PDF remains inaccessible. This tool still accepts only
+user-classified energy bins: it does not parse timestamps, validate time zones,
+check meter data or determine customer eligibility. Approved export limits and
+participation must be verified separately. The public page narrows the source gap
+but does not complete the contractual review or authorize any controls.
 
 Reference calculation
 ---------------------
