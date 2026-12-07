@@ -16,11 +16,15 @@ It describes invitation, compatible equipment, metering and connectivity criteri
 this is not evidence that any particular customer qualifies. It also says higher
 export limits are not expected until early to mid 2027 at the earliest.
 
-The linked full terms PDF remains inaccessible. This tool still accepts only
-user-classified energy bins: it does not parse timestamps, validate time zones,
+The `terms PDF, version 1 dated 26 November 2026
+<https://www.synergy.net.au/-/media/Documents/Terms-and-conditions/Synergy-Solar-Export-Rewards-terms-and-conditions.pdf>`_
+was retrieved later on 7 December. Product Details items 2--5 confirm the windows
+and specify that both rates are GST-exclusive. General Conditions clause 2.2
+incorporates separate DEBS provisions, including GST, which remain unreviewed.
+This tool still accepts only user-classified energy bins: it does not parse timestamps, validate time zones,
 check meter data or determine customer eligibility. Approved export limits and
-participation must be verified separately. The public page narrows the source gap
-but does not complete the contractual review or authorize any controls.
+participation must be verified separately. Retrieval and review of this PDF do
+not complete review of all incorporated documents or authorize any controls.
 
 Reference calculation
 ---------------------
@@ -28,6 +32,8 @@ Reference calculation
 All customer quantities are **synthetic**, over one explicitly specified year:
 800 kWh peak exports, 3,200 kWh off-peak exports, and AUD60 assumed incremental
 participation/monitoring cost. The cost is not an announced program fee.
+Results use the GST-exclusive rates; no GST addition, recovery or adjustment to
+the assumed cost is modelled. They are not a forecast of the final invoiced amount.
 
 .. list-table:: Conditional scenario, AUD/year
    :header-rows: 1
