@@ -36,6 +36,7 @@ jobs:
       - run: energy-agents-nonfirm --output outputs/nonfirm
       - run: energy-agents-guarantee --output outputs/guarantee
       - run: energy-agents-correlation --output outputs/correlation
+      - run: energy-agents-peak-shortfall --output outputs/peak_shortfall
       - run: energy-agents-firm --output outputs/firm_supply
       - run: energy-agents-sharing --output outputs/sharing
       - run: energy-agents-recovery --output outputs/recovery

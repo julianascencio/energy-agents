@@ -1,0 +1,13 @@
+{
+  "rfs_url": "https://www.seci.co.in/uploads/tenders/RfS_for_24000_MWh_Peak_Supply.pdf",
+  "rfs_sha256": "5ec7f91c33894621720a3a30aa75c8e417da20a8264cd91c2226f4a3321a8527",
+  "rfs_sections": [
+    "8.2",
+    "Annexure G"
+  ],
+  "ppa_url": "https://www.seci.co.in/uploads/tenders/Standard_SECI_PPA_24000_MWh_Peak_Supply.pdf",
+  "ppa_sha256": "8fe07de29146ed2ed8c43f2d8fd4def1b03f77e8cc92d48947cd0de2c2784127",
+  "ppa_section": "4.4.1(b)",
+  "publication_date": "2026-12-07",
+  "review_date": "2026-12-08"
+}
