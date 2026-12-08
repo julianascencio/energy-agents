@@ -1,8 +1,8 @@
 {
   "repository": "julianascencio/energy-data-insights",
-  "commit": "c0b71c24cce5cb9244b7d7295cdd40643078c0e4",
+  "commit": "f4751cccf55ce444e965657841b8e10d517d6436",
   "path": "methods/src/energy_methods/hybrid_dispatch.py",
-  "inspected_on": "2026-12-06",
+  "inspected_on": "2026-12-08",
   "capability": "simulate_hybrid: hourly MW/MWh balance with renewable-only charging",
   "execution": false,
   "adapter": "edi_context returns packaged metadata only",
