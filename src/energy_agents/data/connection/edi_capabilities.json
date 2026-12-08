@@ -1,0 +1,23 @@
+{
+  "repository": "julianascencio/energy-data-insights",
+  "commit": "c0b71c24cce5cb9244b7d7295cdd40643078c0e4",
+  "inspected_at": "2026-12-03",
+  "path": "methods/src/energy_methods/bess_service_envelope.py",
+  "blob_sha": "c3d2936e718bb7f30546aa5a15910c92230f1b54",
+  "source_sha256": "0653d403fe530320e2d8f517d055ba1fb3c81ad86343e16222a707fa29cec2dd",
+  "dependency": "Optional energy-methods 0.1.1, Python 3.12+; existing requirements/operations.txt pins wheel SHA256. Standard-library method only; install wheel with --no-deps. Core offline screen requires Python 3.11+ and no EDI.",
+  "capability": "screen_bess_service: constant AC power limit from remaining DC capacity, SOC window and discharge efficiency",
+  "adapter": "One-hour screen_bess_service for each nonzero discharge. Pass internal battery MWh, SOC at interval start, AC discharge target and efficiency once. Does not check charging, shared connection, prices, whole-window accounting or validate the source. No source vendored.",
+  "execution": "Only --edi or the dedicated integration test executes EDI; catalogue inspection is not execution.",
+  "licensing": "Upstream methods metadata declares LicenseRef-ASVA-Noncommercial-1.0; a commercial offering would require appropriate upstream rights. No upstream source is vendored.",
+  "not_reused": [
+    {
+      "path": "methods/src/energy_methods/hybrid_dispatch.py",
+      "reason": "Demand-following greedy dispatch does not audit an externally supplied AC schedule at a shared import/export meter."
+    },
+    {
+      "path": "methods/src/energy_methods/bess_merchant_finance.py",
+      "reason": "Long-horizon cashflow model does not resolve hourly meter collisions. No duplication of its finance calculations."
+    }
+  ]
+}

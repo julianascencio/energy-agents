@@ -34,6 +34,7 @@ scripted tool counts with clearly separated published observations.
    campus_team
    vppa_basis
    nonfirm_service
+   shared_connection
    firm_supply
    correlation_cost
    heat_reuse

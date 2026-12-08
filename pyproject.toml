@@ -21,6 +21,7 @@ docs = ["sphinx>=8,<9", "pydata-sphinx-theme>=0.16,<0.17", "sphinx-gallery>=0.19
 
 [project.scripts]
 energy-agents-export-credit = "energy_agents.business.export_credit:main"
+energy-agents-connection = "energy_agents.business.connection:main"
 energy-agents-award = "energy_agents.business.award:main"
 energy-agents-sharing = "energy_agents.business.sharing:main"
 energy-agents-recovery = "energy_agents.business.recovery:main"
