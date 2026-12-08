@@ -40,6 +40,8 @@ scripted tool counts with clearly separated published observations.
    guarantee_liquidity
    preferred_equity
    export_credit
+
+   auction_revenue
    storage_bid
    benefit_sharing
    completion_budget

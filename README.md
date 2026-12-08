@@ -490,3 +490,12 @@ Tender 12; it does not determine qualification or community support. See
 ### Solar export bill-credit audit
 
 Run `energy-agents-export-credit` for a conditional synthetic AUD credit audit using published WA rates. Includes rate-mix sensitivity and evidence-bound handoffs; no eligibility or export authority. See [method](docs/sphinx/source/export_credit.rst) and [case history](docs/cases/2026-12-06-export-credit.md).
+
+### Brazilian battery auction revenue audit
+
+Run `energy-agents-award` to reconcile observed provisional auction rows against
+the locational selection-price rule. The two-row example exposes a R$11.8403m/year
+interpretation gap; it does not create revenue or establish realised savings.
+Includes decimal rounding bounds, evidence-bound handoffs and a key-free gallery.
+See [method](docs/sphinx/source/auction_revenue.rst) and
+[case history](docs/cases/2026-12-05-auction-revenue.md).
