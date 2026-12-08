@@ -1,0 +1,108 @@
+{
+  "version": "1.0",
+  "case_id": "seci-annexure-g",
+  "currency": "INR",
+  "classification": "published_illustration",
+  "settlement_verified": false,
+  "horizon": "one illustrative non-leap year",
+  "tariff_inr_kwh": "2.75",
+  "evidence": {
+    "rfs_url": "https://www.seci.co.in/uploads/tenders/RfS_for_24000_MWh_Peak_Supply.pdf",
+    "rfs_sha256": "5ec7f91c33894621720a3a30aa75c8e417da20a8264cd91c2226f4a3321a8527",
+    "rfs_sections": [
+      "8.2",
+      "Annexure G"
+    ],
+    "ppa_url": "https://www.seci.co.in/uploads/tenders/Standard_SECI_PPA_24000_MWh_Peak_Supply.pdf",
+    "ppa_sha256": "8fe07de29146ed2ed8c43f2d8fd4def1b03f77e8cc92d48947cd0de2c2784127",
+    "ppa_section": "4.4.1(b)",
+    "publication_date": "2026-12-07",
+    "review_date": "2026-12-08"
+  },
+  "months": [
+    {
+      "buyer": "illustrative-buyer",
+      "month": "Jan",
+      "required_mwh": "12400",
+      "supplied_mwh": "10820",
+      "basis": "supplied_peak_energy_not_generation"
+    },
+    {
+      "buyer": "illustrative-buyer",
+      "month": "Feb",
+      "required_mwh": "11200",
+      "supplied_mwh": "10240",
+      "basis": "supplied_peak_energy_not_generation"
+    },
+    {
+      "buyer": "illustrative-buyer",
+      "month": "Mar",
+      "required_mwh": "12400",
+      "supplied_mwh": "11020",
+      "basis": "supplied_peak_energy_not_generation"
+    },
+    {
+      "buyer": "illustrative-buyer",
+      "month": "Apr",
+      "required_mwh": "12000",
+      "supplied_mwh": "10800",
+      "basis": "supplied_peak_energy_not_generation"
+    },
+    {
+      "buyer": "illustrative-buyer",
+      "month": "May",
+      "required_mwh": "12400",
+      "supplied_mwh": "12480",
+      "basis": "supplied_peak_energy_not_generation"
+    },
+    {
+      "buyer": "illustrative-buyer",
+      "month": "Jun",
+      "required_mwh": "12000",
+      "supplied_mwh": "10600",
+      "basis": "supplied_peak_energy_not_generation"
+    },
+    {
+      "buyer": "illustrative-buyer",
+      "month": "Jul",
+      "required_mwh": "12400",
+      "supplied_mwh": "11280",
+      "basis": "supplied_peak_energy_not_generation"
+    },
+    {
+      "buyer": "illustrative-buyer",
+      "month": "Aug",
+      "required_mwh": "12400",
+      "supplied_mwh": "11280",
+      "basis": "supplied_peak_energy_not_generation"
+    },
+    {
+      "buyer": "illustrative-buyer",
+      "month": "Sep",
+      "required_mwh": "12000",
+      "supplied_mwh": "11600",
+      "basis": "supplied_peak_energy_not_generation"
+    },
+    {
+      "buyer": "illustrative-buyer",
+      "month": "Oct",
+      "required_mwh": "12400",
+      "supplied_mwh": "10820",
+      "basis": "supplied_peak_energy_not_generation"
+    },
+    {
+      "buyer": "illustrative-buyer",
+      "month": "Nov",
+      "required_mwh": "12000",
+      "supplied_mwh": "10800",
+      "basis": "supplied_peak_energy_not_generation"
+    },
+    {
+      "buyer": "illustrative-buyer",
+      "month": "Dec",
+      "required_mwh": "12400",
+      "supplied_mwh": "11280",
+      "basis": "supplied_peak_energy_not_generation"
+    }
+  ]
+}
