@@ -20,6 +20,7 @@ dev = ["pytest>=8,<10", "ruff>=0.9,<1", "build>=1,<2"]
 docs = ["sphinx>=8,<9", "pydata-sphinx-theme>=0.16,<0.17", "sphinx-gallery>=0.19,<0.20", "matplotlib>=3.9,<4"]
 
 [project.scripts]
+energy-agents-stc-quote = "energy_agents.business.stc_quote:main"
 energy-agents-peak-shortfall = "energy_agents.business.peak_shortfall:main"
 energy-agents-export-credit = "energy_agents.business.export_credit:main"
 energy-agents-connection = "energy_agents.business.connection:main"
