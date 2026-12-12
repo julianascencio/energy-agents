@@ -513,3 +513,13 @@ interpretation gap; it does not create revenue or establish realised savings.
 Includes decimal rounding bounds, evidence-bound handoffs and a key-free gallery.
 See [method](docs/sphinx/source/auction_revenue.rst) and
 [case history](docs/cases/2026-12-05-auction-revenue.md).
+
+### Battery STC quote stress
+
+`energy-agents-stc-quote` audits synthetic installer exposure to Australia's
+11 December 2026 proposed battery-subsidy changes. The example identifies 425
+fewer certificates and AUD16,150 conditional margin exposure under explicit
+price/contract assumptions. Rules remain subject to regulations being made.
+See [method](docs/sphinx/source/stc_quote.rst),
+[gallery](examples/business/plot_stc_quote.py) and
+[case record](docs/cases/2026-12-12-stc-quote.md).
