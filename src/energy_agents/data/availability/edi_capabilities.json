@@ -1,0 +1,12 @@
+{
+  "repository": "julianascencio/energy-data-insights",
+  "commit": "f4751cccf55ce444e965657841b8e10d517d6436",
+  "path": "methods/src/energy_methods/reliability_algorithms.py",
+  "blob_sha": "13ddd480e6f3f4b86b93cf10aa6193b51b850c05",
+  "capability": "repairable_availability",
+  "inspected_on": "2026-12-14",
+  "adapter": "edi_compatibility: rejects service-hour failure rate for calendar-up-hour Markov model and partial-derating factor for binary state model",
+  "execution": false,
+  "dependencies": "No EDI runtime dependency; Python >=3.11 standard library. Upstream imports numpy, pandas and failure_rates.",
+  "decision": "Use published equivalent forced outage factor for a homogeneous exposure sensitivity, not a Markov prediction. No upstream code copied."
+}

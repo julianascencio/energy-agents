@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "classification": "modelled_scenario",
+  "country": "ES",
+  "technology": "CCGT",
+  "capacity_mw": "400",
+  "horizon_hours": "8760",
+  "margin_eur_mwh": "30",
+  "dispatch_fraction": "0.5",
+  "review_cost_eur": "5000",
+  "factor_multiplier": "1",
+  "independent_exposure_assumption": true,
+  "field_validated": false,
+  "permissions": {
+    "trade": false,
+    "dispatch": false,
+    "contact": false
+  },
+  "evidence": {
+    "authors": "Eric Jahnke, Armin Ardone, Wolf Fichtner",
+    "article": "https://www.nature.com/articles/s41597-026-08727-6",
+    "article_date": "2026-12-13",
+    "dataset": "https://doi.org/10.5281/zenodo.22077639",
+    "dataset_date": "2026-08-24",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Selected DE/ES/FR CCGT rows and nine columns, converted to JSON; no numeric changes. benchmarks.json is CC-BY-SA-4.0, not repository MIT.",
+    "files": {
+      "kpis_tech_ALL.csv": "md5:0385daf0883de6e48d9c577fe1e3b317",
+      "kpis_columns_explanation.csv": "md5:a114004bc081634bbedac13b29900a68"
+    },
+    "verified_on": "2026-12-14",
+    "scope": "Historical aggregated 2016-2025 large-generator statistics, not asset predictions. Forced categories exclude maintenance."
+  }
+}

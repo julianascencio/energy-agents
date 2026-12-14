@@ -513,3 +513,7 @@ interpretation gap; it does not create revenue or establish realised savings.
 Includes decimal rounding bounds, evidence-bound handoffs and a key-free gallery.
 See [method](docs/sphinx/source/auction_revenue.rst) and
 [case history](docs/cases/2026-12-05-auction-revenue.md).
+
+### Forced-outage allowance screen
+
+`energy-agents-availability` compares full-only and partial-derating allowances using attributed historical CCGT benchmarks and synthetic EUR assumptions. See [case history](docs/cases/2026-12-14-availability.md). No field validation or investment recommendation.
