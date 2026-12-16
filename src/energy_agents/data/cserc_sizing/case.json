@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "case_id": "cserc-illustration-2-budget",
+  "classification": "modelled_synthetic",
+  "currency": "INR",
+  "horizon": "one-time indicative equipment budget",
+  "technology": "solar",
+  "project_kind": "new_captive",
+  "cod": "2027-07-01",
+  "solar_mw_ac": "25",
+  "contract_demand_equivalent_mw": "10",
+  "demand_basis": "published_illustration_2_10_MW_not_automatic_MVA_conversion",
+  "unit_cost_inr_per_kwh": "18000",
+  "review_cost_inr": "100000",
+  "compliance_verified": false,
+  "evidence": {
+    "source_url": "https://cserc.gov.in/upload/upload_news/11-12-2026_1796986164.pdf",
+    "sha256": "224c02cc5855f5b00be6ee12eed8f398c9ec916875cca77b5dbabbba6285e534",
+    "listing_url": "https://cserc.gov.in/Welcome/show_news",
+    "publication_date": "2026-12-11",
+    "retrieved_on": "2026-12-16",
+    "status": "approved_for_gazette_notification_not_verified_effective",
+    "partition": "Amendment 16 / regulation 18.2(b), PDF pages 4-5, printed pages 13-14; commencement page 1",
+    "observed_example": {
+      "contract_demand_mva": "10.5",
+      "illustrated_equivalent_mw": "10",
+      "solar_mw_ac": "25",
+      "bess_mwh": "19"
+    },
+    "unresolved": [
+      "Gazette notification and applicability",
+      "Clause versus illustration interpretation",
+      "Customer-specific MVA to MW basis",
+      "Full consolidated regulation and amendments",
+      "Equipment AC/DC rating, degradation and grid studies"
+    ]
+  },
+  "connection": "licensee_network"
+}
