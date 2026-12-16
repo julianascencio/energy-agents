@@ -513,3 +513,9 @@ interpretation gap; it does not create revenue or establish realised savings.
 Includes decimal rounding bounds, evidence-bound handoffs and a key-free gallery.
 See [method](docs/sphinx/source/auction_revenue.rst) and
 [case history](docs/cases/2026-12-05-auction-revenue.md).
+
+### Conditional captive-solar battery budget
+
+Run `energy-agents-cserc-sizing` for the CSERC illustration-versus-clause sizing audit.
+The 19/25 MWh scenarios retain unresolved notification and interpretation; costs are synthetic.
+[Case, evidence, prompts and reproduction](docs/cases/2026-12-16-cserc-sizing.md).

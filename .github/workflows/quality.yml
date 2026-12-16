@@ -36,6 +36,7 @@ jobs:
       - run: energy-agents-nonfirm --output outputs/nonfirm
       - run: energy-agents-guarantee --output outputs/guarantee
       - run: energy-agents-correlation --output outputs/correlation
+      - run: energy-agents-cserc-sizing --output outputs/cserc_sizing
       - run: energy-agents-peak-shortfall --output outputs/peak_shortfall
       - run: energy-agents-firm --output outputs/firm_supply
       - run: energy-agents-connection --output outputs/connection
@@ -81,7 +82,8 @@ jobs:
       - run: python -m pip install -e ".[dev,mcp]"
       # This EDI module is stdlib-only; other scientific EDI dependencies are unrelated.
       - uses: ./.github/actions/install-operations-backend
-      - run: python -m pytest tests/test_operations_service.py tests/test_operations_mcp.py tests/test_cen_operations.py tests/test_heat_reuse.py tests/test_firm_supply.py tests/test_correlation.py tests/test_augmentation.py tests/test_recovery.py tests/test_connection.py
+      - run: python -m pytest tests/test_operations_service.py tests/test_operations_mcp.py tests/test_cen_operations.py tests/test_heat_reuse.py tests/test_firm_supply.py tests/test_correlation.py tests/test_augmentation.py tests/test_recovery.py tests/test_connection.py tests/test_cserc_sizing_edi.py
+      - run: energy-agents-cserc-sizing --edi --output outputs/cserc_sizing_edi
       - run: energy-agents-connection --edi --output outputs/connection_edi
       - run: energy-agents-correlation --edi --output outputs/correlation_edi
       - run: energy-agents-recovery --edi --output outputs/recovery_edi
