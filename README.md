@@ -513,3 +513,7 @@ interpretation gap; it does not create revenue or establish realised savings.
 Includes decimal rounding bounds, evidence-bound handoffs and a key-free gallery.
 See [method](docs/sphinx/source/auction_revenue.rst) and
 [case history](docs/cases/2026-12-05-auction-revenue.md).
+
+### RTP fuel-credit reconciliation
+
+`energy-agents-rtp-allocation` runs a synthetic monthly accounting audit inspired by Georgia PSC Docket 57171. It separates actual/projected load allocations, true-ups and regulatory-balance entries from customer savings. See [case history](docs/cases/2026-12-18-rtp-allocation.md) and [gallery example](examples/business/plot_rtp_allocation.py). No live posting or tariff certification.
