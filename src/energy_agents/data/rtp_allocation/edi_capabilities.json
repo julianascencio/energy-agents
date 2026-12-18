@@ -1,0 +1,20 @@
+{
+  "repository": "julianascencio/energy-data-insights",
+  "commit": "f4751cccf55ce444e965657841b8e10d517d6436",
+  "inspected_at": "2026-12-18",
+  "execution": false,
+  "adapter": "edi_context returns this bounded source catalogue only; no analytical adapter is appropriate for this monthly USD allocation. Discovery is not execution.",
+  "dependency": "Core uses Python 3.11+ standard library. No new EDI dependency or vendored upstream source. Existing whole-gallery EDI 0.1.1 remains pinned in requirements/operations.txt.",
+  "inspected": [
+    {
+      "path": "methods/src/energy_methods/metrics.py",
+      "blob_sha": "dfce2774f292893df10ced49924217285b34e195",
+      "reason_not_used": "Energy forecast metrics exclude negative pairs and use floating point; not a signed USD ledger or cost allocator."
+    },
+    {
+      "path": "methods/src/energy_methods/wind_project_finance.py",
+      "blob_sha": "df867d3fcbcb12d7a597a141bb6a36e1731f26f0",
+      "reason_not_used": "Debt annuity and annual cash-cover models do not implement utility fuel/base allocation; using them would imply unsupported financing economics."
+    }
+  ]
+}

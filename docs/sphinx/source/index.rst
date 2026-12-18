@@ -35,6 +35,7 @@ scripted tool counts with clearly separated published observations.
    vppa_basis
    nonfirm_service
    peak_shortfall
+   rtp_allocation
    shared_connection
    firm_supply
    correlation_cost

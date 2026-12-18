@@ -1,0 +1,123 @@
+{
+  "version": "1.0",
+  "case_id": "georgia-rtp-fixed-cost-synthetic",
+  "currency": "USD",
+  "classification": "synthetic",
+  "evidence": {
+    "reviewed_at": "2026-12-18",
+    "event_date": "2026-12-15",
+    "news_publication_date": "2026-12-15",
+    "news_url": "https://www.selc.org/press-release/georgia-regulators-require-data-centers-to-pay-for-additional-categories-of-fuel-costs/",
+    "news_classification": "Intervenor primary statement of vote; not signed Commission order",
+    "filing_date": "2026-12-01",
+    "agreement_date": "2026-11-23",
+    "filing_url": "https://psc.ga.gov/search/facts-document/?documentId=229589",
+    "download_url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229589/110652",
+    "zip_sha256": "ff88733517f0c57392d33a27d511402c3b1753404fd00448cb9add88f7532a1b",
+    "member": "57171 RTP Fuel Credit Methodology Stipulation with RSM.pdf",
+    "member_sha256": "501033aa633c8e92293141861fd3c486d1bb582d6f9ccce2dc7b100595fa5e3e",
+    "source_status": "Official filed stipulation, not final signed order",
+    "source_sections": [
+      "2: fixed costs, actual loads and preliminary true-up; new FT/storage projected load",
+      "3: non-dispatchable PPA costs AND energy in hourly method (out of model scope)",
+      "4: fuel/base transfer and future regulatory-asset recovery",
+      "9: specialized assistance cap USD75000/year, not a quoted service fee"
+    ],
+    "limitations": [
+      "All costs, loads, prior bookings and review fee are synthetic, not Georgia Power data.",
+      "Final signed order and complete hourly fuel methodology remain unverified. No compliance determination.",
+      "Total eligible MWh includes RTP by explicit scenario assumption; source denominator boundaries require confirmation before live use.",
+      "Only listed fixed-cost categories are modelled; no hourly marginal costs, non-dispatchable PPA integration or catch-all new-cost classification.",
+      "No automatic bills, journal posting, tariff filing or external communication.",
+      "Regulatory balance is a simplified matching entry, not recognized cash or guaranteed recovery; classes, timing, taxes and discounting unresolved.",
+      "Monthly category credits rounded half-up to cents for illustration, not a verified regulatory rounding convention.",
+      "Allocation differences and true-ups are accounting exposure, not avoided losses or customer savings.",
+      "Deterministic recomputation is not independent review; no LLM execution or superiority claim."
+    ]
+  },
+  "scope": "listed_fixed_costs_only",
+  "action": "advisory_audit",
+  "denominator_basis": "assumed_total_eligible_mwh_including_rtp",
+  "final_order_verified": false,
+  "assumed_review_fee_usd": "30000",
+  "months": [
+    {
+      "month": "2027-01",
+      "actual": {
+        "total_eligible_mwh": "1000",
+        "rtp_mwh": "100"
+      },
+      "projected": {
+        "total_eligible_mwh": "1000",
+        "rtp_mwh": "300"
+      },
+      "previously_booked_incremental_credit_usd": "680000",
+      "costs": [
+        {
+          "category": "existing_ft",
+          "incurred_usd": "1000000"
+        },
+        {
+          "category": "new_ft",
+          "incurred_usd": "2000000"
+        },
+        {
+          "category": "gas_resale_gain_loss",
+          "incurred_usd": "-100000"
+        }
+      ]
+    },
+    {
+      "month": "2027-02",
+      "actual": {
+        "total_eligible_mwh": "1000",
+        "rtp_mwh": "200"
+      },
+      "projected": {
+        "total_eligible_mwh": "1000",
+        "rtp_mwh": "300"
+      },
+      "previously_booked_incremental_credit_usd": "720000",
+      "costs": [
+        {
+          "category": "existing_ft",
+          "incurred_usd": "1200000"
+        },
+        {
+          "category": "new_ft",
+          "incurred_usd": "2000000"
+        },
+        {
+          "category": "gas_resale_gain_loss",
+          "incurred_usd": "-200000"
+        }
+      ]
+    },
+    {
+      "month": "2027-03",
+      "actual": {
+        "total_eligible_mwh": "1000",
+        "rtp_mwh": "400"
+      },
+      "projected": {
+        "total_eligible_mwh": "1000",
+        "rtp_mwh": "300"
+      },
+      "previously_booked_incremental_credit_usd": "1000000",
+      "costs": [
+        {
+          "category": "existing_ft",
+          "incurred_usd": "1000000"
+        },
+        {
+          "category": "new_ft",
+          "incurred_usd": "2000000"
+        },
+        {
+          "category": "gas_resale_gain_loss",
+          "incurred_usd": "0"
+        }
+      ]
+    }
+  ]
+}
