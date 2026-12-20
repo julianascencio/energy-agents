@@ -513,3 +513,14 @@ interpretation gap; it does not create revenue or establish realised savings.
 Includes decimal rounding bounds, evidence-bound handoffs and a key-free gallery.
 See [method](docs/sphinx/source/auction_revenue.rst) and
 [case history](docs/cases/2026-12-05-auction-revenue.md).
+
+
+### Rooftop PV control-completion screen
+
+`energy-agents-pv-release --output outputs/pv_release` runs an offline,
+conditional German rooftop-PV example inspired by the 18 December 2026 energy
+package. It compares all-three-prerequisite completion dates, retains permanent
+and connection caps, and reports synthetic EUR/kWh economics without claiming
+legal eligibility, a verified tariff or field benefits. See
+[case history](docs/cases/2026-12-20-pv-control-release.md) and
+[workflow documentation](docs/sphinx/source/pv_control_release.rst).
