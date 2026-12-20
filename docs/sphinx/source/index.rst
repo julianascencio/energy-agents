@@ -41,6 +41,7 @@ scripted tool counts with clearly separated published observations.
    heat_reuse
    guarantee_liquidity
    preferred_equity
+   pv_control_release
    export_credit
 
    auction_revenue
