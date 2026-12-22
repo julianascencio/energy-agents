@@ -1,0 +1,24 @@
+{
+  "repository": "julianascencio/energy-data-insights",
+  "commit": "f4751cccf55ce444e965657841b8e10d517d6436",
+  "inspected_on": "2026-12-22",
+  "adapter": "edi_context(): bounded source-derived metadata; no execution",
+  "execution": false,
+  "package": "energy-methods 0.1.1; Python >=3.12",
+  "upstream_dependencies": [
+    "numpy",
+    "pandas",
+    "scipy via failure_rates"
+  ],
+  "local_dependencies": "Python >=3.11 standard library only",
+  "capabilities": [
+    {
+      "path": "methods/src/energy_methods/reliability_algorithms.py",
+      "blob_sha": "13ddd480e6f3f4b86b93cf10aa6193b51b850c05",
+      "function": "repairable_availability",
+      "decision": "Useful upstream scenario generator for expected downtime; not executed or vendored. Its Markov expectations and kW energy-at-risk outputs are not declared unavailable MW or actual regulatory performance. Automatic conversion is intentionally unsupported."
+    }
+  ],
+  "reuse": "Existing finance RoleSpec, orchestrator and input digest; no new agent or duplicate reliability predictor.",
+  "licensing": "EDI declares LicenseRef-ASVA-Noncommercial-1.0; downstream commercial execution requires appropriate rights."
+}
