@@ -1,0 +1,24 @@
+{
+  "verified_on": "2026-12-22",
+  "procedure": {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+    "resolution_date": "2026-11-27",
+    "publication_date": "2026-12-22",
+    "effective_date": "2026-12-23",
+    "pdf_url": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26905.pdf",
+    "pdf_sha256": "4437b00c602c966e1ce635dac0e2cb85df8da47317c032841d3de6fa22694356",
+    "reviewed_partition": "P.O.17 sections 3, 4.1, 12 and 13: stress-hour definition, annual availability verification and settlement. Other sections not claimed fully reviewed."
+  },
+  "order": {
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19329",
+    "order_date": "2026-09-15",
+    "publication_date": "2026-09-17",
+    "pdf_url": "https://www.boe.es/boe/dias/2026/09/17/pdfs/BOE-A-2026-19329.pdf",
+    "pdf_sha256": "2c0021cec5fce211051347c76096e75ef032a0cffe4dada6cf045e552b519ece",
+    "reviewed_partition": "Articles 20, 24 and 27. Implementation limited to 20(1) and 27(a); no activation/test or disqualification calculation."
+  },
+  "observed_rule": "Standalone storage annual mean availability uses net power less declared unavailability in stress hours; Pinc=min(0,Pdisp-Psub); signed obligation=Pinc*auction_mean_price*1.2. Gross monthly remuneration uses own awarded price and awarded firm MW /12.",
+  "not_observed": [
+    "Awarded project, price, stress-hour schedule, plant performance, costs, or realised cash flow"
+  ]
+}

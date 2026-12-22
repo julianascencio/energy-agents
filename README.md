@@ -513,3 +513,13 @@ interpretation gap; it does not create revenue or establish realised savings.
 Includes decimal rounding bounds, evidence-bound handoffs and a key-free gallery.
 See [method](docs/sphinx/source/auction_revenue.rst) and
 [case history](docs/cases/2026-12-05-auction-revenue.md).
+
+### Spanish standalone-storage availability audit
+
+Run `energy-agents-capacity --output outputs/capacity` for an offline synthetic
+annual exposure audit prompted by Spain's 22 December 2026 P.O.17 publication.
+It separates available capacity from dispatch, annual averaging from hourly
+shortfall clipping, and own award price from auction mean price. The example's
+EUR54,794.52 availability deduction is modelled, not an actual settlement.
+See [workflow and limitations](docs/sphinx/source/capacity_availability.rst) and
+[case history](docs/cases/2026-12-22-capacity-availability.md).

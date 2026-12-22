@@ -34,6 +34,7 @@ scripted tool counts with clearly separated published observations.
    campus_team
    vppa_basis
    nonfirm_service
+   capacity_availability
    peak_shortfall
    shared_connection
    firm_supply
