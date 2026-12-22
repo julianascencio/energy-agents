@@ -17,6 +17,19 @@ Reusable inputs, connectors, domain methods, bounded agent workflows and runnabl
 Documentation links become live after merging and enabling GitHub Pages with the
 **GitHub Actions** source. PR documentation builds are available as workflow artifacts.
 
+## Partial battery day-ahead swap screen
+
+Reconcile fixed payments, signed reference settlements and residual merchant exposure.
+The Thunder-inspired quarter is synthetic, advisory and offline/key-free.
+
+```bash
+energy-agents-tolling --output outputs/tolling
+```
+
+[Method and assumptions](docs/sphinx/source/tolling_waterfall.rst) ·
+[Runnable gallery](examples/business/plot_tolling_waterfall.py) ·
+[Case history](docs/cases/2026-12-22-tolling-waterfall.md)
+
 ## Shared solar and battery connection audit
 
 Compare supplied hybrid schedules at one import/export meter before relying on

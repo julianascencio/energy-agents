@@ -53,6 +53,7 @@ scripted tool counts with clearly separated published observations.
    transformer_procurement
    bridge_power
    bess_business
+   tolling_waterfall
    gallery/index
    api
    literature

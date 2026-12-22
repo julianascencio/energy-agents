@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "case_id": "synthetic-partial-da-swap-2028-q2",
+  "classification": "synthetic",
+  "currency": "EUR",
+  "cash_basis": "nominal_undiscounted_before_tax_and_debt",
+  "source": {
+    "id": "zelestra-thunder-20261221",
+    "url": "https://zelestra.energy/en/news/zelestra-bkw-thunder-bess-tolling-agreement-germany",
+    "publication_date": "2026-12-21",
+    "access_date": "2026-12-22",
+    "event": "Agreement announced; exact signing date not separately disclosed",
+    "classification": "primary_company_announcement_not_contract",
+    "observed": {
+      "asset_mw": "180",
+      "asset_mwh": "412.5",
+      "contracted_mw": "144",
+      "term_years": 7,
+      "expected_cod": "2028-04",
+      "structure": "financial day-ahead swap; developer retains ownership and operation"
+    },
+    "not_disclosed": [
+      "Fixed rate",
+      "Settlement benchmark and charging-cost allocation",
+      "Availability adjustments and deductions",
+      "Rights to ancillary/intraday revenue",
+      "Credit, collateral, tax and termination provisions"
+    ],
+    "boundary": "Only capacity, term, announced structure and expected COD are sourced. Every monetary amount and detailed settlement mechanism in the example is synthetic."
+  },
+  "actual_contract_verified": false,
+  "asset_mw": "180",
+  "contracted_mw": "144",
+  "fixed_eur_per_mw_month": "5000",
+  "settlement_basis": "explicit_whole_asset_net_da_reference_scaled_by_mw_share",
+  "other_revenue_rights": "assumed_retained_excluding_da",
+  "assumptions": [
+    "April-June 2028 full months only; all monetary inputs are hypothetical, not Thunder forecasts.",
+    "The same whole-asset operation is held fixed across merchant and swap scenarios. No dispatch optimisation.",
+    "Both actual and reference day-ahead contribution are net of charging purchases and market fees.",
+    "Assumed settlement: owner receives fixed contracted-MW payment and pays contracted share of explicit whole-asset net reference; negative reference reverses the payment.",
+    "All separately entered non-day-ahead net contribution is assumed retained; no overlapping revenue or cost.",
+    "Payment factors reduce only fixed payments. Reference is already supplied on its intended basis and is not multiplied again.",
+    "Operating cost excludes charging/market costs already netted in contribution; incremental cost is charged only to swap.",
+    "All payments are assumed collectible in the same month. No contractual details inferred from MW share."
+  ],
+  "limitations": [
+    "Not actual contract valuation, accounting recognition, invoice approval or realised benefit.",
+    "No physical feasibility, forecasts, probabilistic risk reduction or independent agent advantage validated.",
+    "Excludes capex, debt, tax, inflation, collateral, default, termination, time value and cash-payment lags.",
+    "No extrapolation of three months to the announced seven-year term.",
+    "Recomputation validates arithmetic and handoff consistency, not source truth or independent review."
+  ],
+  "months": [
+    {
+      "month": "2028-04",
+      "actual_net_da_eur": "1000000",
+      "reference_net_da_eur": "1100000",
+      "retained_other_net_eur": "300000",
+      "fixed_payment_factor": "0.95",
+      "operating_cost_eur": "200000",
+      "contract_deduction_eur": "20000",
+      "incremental_cost_eur": "10000"
+    },
+    {
+      "month": "2028-05",
+      "actual_net_da_eur": "400000",
+      "reference_net_da_eur": "600000",
+      "retained_other_net_eur": "250000",
+      "fixed_payment_factor": "0.90",
+      "operating_cost_eur": "200000",
+      "contract_deduction_eur": "40000",
+      "incremental_cost_eur": "10000"
+    },
+    {
+      "month": "2028-06",
+      "actual_net_da_eur": "-100000",
+      "reference_net_da_eur": "-50000",
+      "retained_other_net_eur": "200000",
+      "fixed_payment_factor": "1",
+      "operating_cost_eur": "200000",
+      "contract_deduction_eur": "0",
+      "incremental_cost_eur": "10000"
+    }
+  ]
+}
