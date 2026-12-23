@@ -513,3 +513,15 @@ interpretation gap; it does not create revenue or establish realised savings.
 Includes decimal rounding bounds, evidence-bound handoffs and a key-free gallery.
 See [method](docs/sphinx/source/auction_revenue.rst) and
 [case history](docs/cases/2026-12-05-auction-revenue.md).
+
+
+## AgNes storage financing-fee allowance
+
+Run `energy-agents-agnes --output outputs/agnes` for a synthetic standalone-storage
+evidence screen and fee allowance. At 50 MW and an assumed EUR5.50/kW/year, the
+2029–2043 allowance is EUR275,000/year (EUR2.354m PV at 8%). No exemption is granted.
+The optional `--edi` adapter executes pinned Energy Data Insights methods to express
+that allowance as an additional captured-margin hurdle.
+See [the case history](docs/cases/2026-12-23-agnes-storage.md) and
+[gallery source](examples/business/plot_agnes_storage.py) for evidence, assumptions,
+reproduction, permission boundaries and sensitivity.
