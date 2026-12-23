@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "repository": "julianascencio/energy-data-insights",
+  "commit": "f4751cccf55ce444e965657841b8e10d517d6436",
+  "path": "methods/src/energy_methods/bess_merchant_finance.py",
+  "blob_sha": "993330daa80b50c66805b555f7e519baaf9bfe23",
+  "module_sha256": "9f1e7a10f229d55487c284b490848f6b47cb37ba14b564c26df504fab2b55c19",
+  "inspected_on": "2026-12-23",
+  "capabilities": [
+    "discharged_energy_mwh",
+    "required_captured_margin_eur_per_mwh"
+  ],
+  "execution": false,
+  "adapter": "edi_margin_bridge executes only with explicit --edi or Python call; metadata alone is not execution",
+  "dependencies": "Default Python >=3.11 stdlib. Optional Python >=3.12 energy-methods==0.1.1 from requirements/operations.txt; module hash must match inspected source.",
+  "input_boundary": "Positive bounded synthetic trading assumptions; zero base margin; cumulative undiscounted financing fee is target contribution. No contracts, credentials or market orders.",
+  "output_boundary": "Annual illustrative discharge and additional captured margin needed to fund assumed fees. No dispatch feasibility, forecasts, exemption decision, or DSCR.",
+  "reuse": "Existing finance role, orchestrator and input digest; no new agent or copied EDI method."
+}
