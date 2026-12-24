@@ -43,6 +43,7 @@ scripted tool counts with clearly separated published observations.
    preferred_equity
    export_credit
 
+   italy_capacity
    auction_revenue
    storage_bid
    benefit_sharing

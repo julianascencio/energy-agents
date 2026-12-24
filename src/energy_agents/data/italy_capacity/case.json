@@ -1,0 +1,183 @@
+{
+  "version": "1.0",
+  "case_id": "synthetic-italy-2028-battery",
+  "classification": "synthetic",
+  "currency": "EUR",
+  "delivery_year": 2028,
+  "asset_type": "standalone_electrochemical",
+  "cohort": "not_in_2027_offer_curve",
+  "ep_reported_to_terna": true,
+  "evidence": {
+    "version": "1.0",
+    "reviewed_on": "2026-12-24",
+    "delivery_year": 2028,
+    "auction_dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ],
+    "sources": [
+      {
+        "id": "results",
+        "url": "https://download.terna.it/terna/Terna_capacity_market_esiti_asta_2028_8df60565531cb86.pdf",
+        "publication_date": "2026-12-22",
+        "scope": "New authorised CDP and annual premiums by area; not project awards",
+        "sha256": "496e10d79a43bfe6521851a7a5fe9602c2c4af5246efd21d0bfb806f8a541bcc"
+      },
+      {
+        "id": "ratings",
+        "url": "https://download.terna.it/terna/CM_DTF2_allegato_4_2028_mod_derating_8df2b9cd7b1db16.pdf",
+        "publication_date": "2026-10-19",
+        "scope": "Section 8.3 Table 11: retained CDP percent; cohort and reported E/P conditions",
+        "sha256": "c0c1fba2837d5d7e97d967c816a52d45c0ced426f7ba61fd52aece1bd693fee6"
+      },
+      {
+        "id": "dtf",
+        "url": "https://download.terna.it/terna/CM_DTF2_8df2b9de39b1b98.pdf",
+        "publication_date": "2026-10-19",
+        "sha256": "4c40a7e301bc4cc390bd44b34a01abd626cf91e87fbb81bec9a4f9f0e7b6b632",
+        "scope": "4.2: maximum available energy / maximum deliverable power; operator reports E/P; no fractional interpolation implemented"
+      },
+      {
+        "id": "rules",
+        "url": "https://download.terna.it/terna/DISCIPLINA_PrimaAttuazione_25_ultima_versione_8df2b9e06fa69ea.pdf",
+        "publication_date": "2026-10-19",
+        "sha256": "ab8c85e7af199d8e3432387b55362e0dffcebd2dbccff502c72edc1188347a2b",
+        "scope": "14.3,15.3,50.1: monthly fixed component uses accepted quantities and premiums; no entitlement inferred"
+      },
+      {
+        "id": "contract",
+        "url": "https://download.terna.it/terna/Allegato_2_Contratto_Capacity_Market_8df2b9dafef8afd.pdf",
+        "publication_date": "2026-10-19",
+        "sha256": "44ea07728e399378f44041d30d84150fab8ccd479f0de4e7120afcf4d42a0b33",
+        "scope": "4.2 portal committed capacity; 5.1 fixed minus hourly variable charges; other adjustments excluded"
+      }
+    ],
+    "areas": {
+      "NORD": {
+        "premium_eur_mw_year": 86000,
+        "cdp_percent": [
+          11,
+          21,
+          30,
+          40,
+          44,
+          49,
+          52,
+          55
+        ]
+      },
+      "CNOR": {
+        "premium_eur_mw_year": 86000,
+        "cdp_percent": [
+          11,
+          21,
+          30,
+          40,
+          44,
+          49,
+          52,
+          55
+        ]
+      },
+      "CSUD": {
+        "premium_eur_mw_year": 35000,
+        "cdp_percent": [
+          13,
+          26,
+          39,
+          51,
+          58,
+          64,
+          68,
+          71
+        ]
+      },
+      "SUD": {
+        "premium_eur_mw_year": 35000,
+        "cdp_percent": [
+          7,
+          13,
+          17,
+          21,
+          24,
+          26,
+          28,
+          29
+        ]
+      },
+      "CALA": {
+        "premium_eur_mw_year": 35000,
+        "cdp_percent": [
+          7,
+          13,
+          17,
+          21,
+          24,
+          26,
+          28,
+          29
+        ]
+      },
+      "SICI": {
+        "premium_eur_mw_year": 48000,
+        "cdp_percent": [
+          7,
+          13,
+          17,
+          21,
+          24,
+          27,
+          30,
+          33
+        ]
+      },
+      "SARD_NORD": {
+        "premium_eur_mw_year": 35000,
+        "cdp_percent": [
+          7,
+          13,
+          17,
+          21,
+          24,
+          27,
+          30,
+          33
+        ]
+      },
+      "SARD_SUD": {
+        "premium_eur_mw_year": 48000,
+        "cdp_percent": [
+          7,
+          13,
+          17,
+          21,
+          24,
+          27,
+          30,
+          33
+        ]
+      }
+    }
+  },
+  "maximum_deliverable_mw": "100",
+  "maximum_available_energy_mwh": "400",
+  "duration_hours": 4,
+  "area": "NORD",
+  "assumed_accepted_cdp_mw": "30",
+  "accepted_capacity_ref": "synthetic:award-assumption-not-portal-record",
+  "monthly_variable_charges_eur": [
+    "0",
+    "100000",
+    "250000"
+  ],
+  "service": {
+    "declared_dc_energy_mwh": "480",
+    "initial_soc_fraction": "1",
+    "reserve_soc_fraction": "0.1",
+    "usable_capacity_fraction": "1",
+    "discharge_efficiency": "0.95"
+  },
+  "capacity_class": "new_authorised",
+  "previously_committed": false,
+  "macse_contracted": false
+}
