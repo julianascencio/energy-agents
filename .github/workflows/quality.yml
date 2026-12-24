@@ -45,6 +45,7 @@ jobs:
       - run: energy-agents-heat --output outputs/heat_reuse
       - run: energy-agents-equity --output outputs/preferred_equity
       - run: energy-agents-export-credit --output outputs/export_credit
+      - run: energy-agents-italy-capacity --output outputs/italy_capacity
       - run: energy-agents-award --output outputs/auction_revenue
       - run: energy-agents-bid --output outputs/storage_bid
       - run: energy-agents-debt --output outputs/wind_debt
@@ -82,6 +83,8 @@ jobs:
       # This EDI module is stdlib-only; other scientific EDI dependencies are unrelated.
       - uses: ./.github/actions/install-operations-backend
       - run: python -m pytest tests/test_operations_service.py tests/test_operations_mcp.py tests/test_cen_operations.py tests/test_heat_reuse.py tests/test_firm_supply.py tests/test_correlation.py tests/test_augmentation.py tests/test_recovery.py tests/test_connection.py
+      - run: python -m pytest tests/test_italy_capacity_edi.py
+      - run: energy-agents-italy-capacity --edi --output outputs/italy_capacity_edi
       - run: energy-agents-connection --edi --output outputs/connection_edi
       - run: energy-agents-correlation --edi --output outputs/correlation_edi
       - run: energy-agents-recovery --edi --output outputs/recovery_edi
