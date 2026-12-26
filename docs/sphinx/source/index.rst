@@ -44,6 +44,7 @@ scripted tool counts with clearly separated published observations.
    export_credit
 
    auction_revenue
+   storage_tariff
    storage_bid
    benefit_sharing
    completion_budget
