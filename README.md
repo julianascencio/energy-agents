@@ -513,3 +513,7 @@ interpretation gap; it does not create revenue or establish realised savings.
 Includes decimal rounding bounds, evidence-bound handoffs and a key-free gallery.
 See [method](docs/sphinx/source/auction_revenue.rst) and
 [case history](docs/cases/2026-12-05-auction-revenue.md).
+
+### Fixed storage tariff hurdles
+
+Run `energy-agents-storage-tariff --output outputs/storage_tariff` for a synthetic INR annual cash and equity hurdle screen inspired by December 2026 storage-finance research. The example detects cash shortfalls hidden by average-year coverage; no actual bid or bankability is certified. See [case history](docs/cases/2026-12-26-storage-tariff.md) and [workflow documentation](docs/sphinx/source/storage_tariff.rst).
