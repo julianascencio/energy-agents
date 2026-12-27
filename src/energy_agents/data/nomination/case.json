@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "classification": "synthetic",
+  "currency": "EUR",
+  "capacity_mw": "100",
+  "fixed_all_in_eur_mwh": "85",
+  "review_cost_eur": "5000",
+  "scope": "One synthetic phase; hourly signed deviations; 2033-2037 only; no outages or nomination reductions; no VAT, debt, capex, discounting or contract approval",
+  "permissions": {"submit_nomination": false, "trade": false, "dispatch": false, "approve_invoice": false, "contact_counterparty": false},
+  "evidence": {
+    "contract_url": "https://back.epcg.com/storage/editor-uploads/V0rwx3reNTXvXAqNIZT50bqSS9EwyD7lrL4OyY3q.pdf",
+    "sha256": "114b61c2c5fcc9c3f34e5efbbb8dca4ef1dbb84d8386d5954f4757829668ae2b",
+    "retrieved": "2026-12-27",
+    "document_date": "2026-12-15",
+    "pages_reviewed": [1, 3, 5, 6, 9, 10, 11, 12, 13, 14, 28],
+    "clauses": ["2.5", "4.1-4.5", "6.3-6.5"],
+    "approval_status": "not_verified",
+    "news_url": "https://mina.news/article/epcg-otkazana-skup%C5%A1tina-akcionara-o-snabdijevanju-budu%C4%87eg-data-centra",
+    "news_published": "2026-12-24",
+    "news_event": "2026-12-24",
+    "news_classification": "secondary_report_of_company_statement"
+  }
+}
