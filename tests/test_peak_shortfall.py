@@ -122,3 +122,32 @@ def test_forbidden_planner(tool, task):
 def test_cli(tmp_path):
     main(["--output", str(tmp_path)])
     assert (tmp_path / "workflow.json").exists()
+
+
+@pytest.mark.parametrize('basis', [None, 'pending', 'claimed', 'approved', True, ''])
+def test_relief_cannot_be_adjudicated(basis):
+    c = synthetic()
+    if basis is None:
+        del c['relief_basis']
+    else:
+        c['relief_basis'] = basis
+    with pytest.raises(ValueError, match='Relief'):
+        audit(c)
+    assert run_workflow(c)['states'] == {
+        'evidence': 'failed', 'finance': 'blocked', 'check': 'blocked'}
+
+
+def test_no_relief_assumption_is_bound_to_report():
+    c = reference_case()
+    report = audit(c)
+    assert not report['liability_determined']
+    assert report['relief_basis'] == 'assume_no_relief_for_illustration'
+    report['liability_determined'] = True
+    with pytest.raises(ValueError):
+        verify_handoff(c, report)
+
+
+def test_old_input_version_rejected():
+    c = synthetic()
+    c['version'] = '1.0'
+    assert not run_workflow(c)['success']

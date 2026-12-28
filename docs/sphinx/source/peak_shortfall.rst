@@ -36,7 +36,7 @@ independent review. Deterministic direct/workflow parity is tested; no LLM ran,
 and token usage, model cost and latency are unknown. No agent superiority claimed.
 
 The bounded EDI adapter returns capability metadata pinned at
-``c0b71c24cce5cb9244b7d7295cdd40643078c0e4``. Its hybrid balance method cannot certify
+``f4751cccf55ce444e965657841b8e10d517d6436``. Its hybrid balance method cannot certify
 buyer-specific peak deliveries; it is not executed. No EDI code is copied.
 
 Reproduce (offline, no keys)
@@ -52,3 +52,17 @@ Reproduce (offline, no keys)
 
 Modified scenarios must be labelled synthetic. Live account or dispatch actions
 are unsupported. Source retrieval is manual; changes require a new evidence review.
+
+Contractual applicability gate (version 1.1)
+--------------------------------------------
+
+PPA article 4.4.4 provides a force-majeure exception; articles 11.3--11.5
+address qualification, exclusions and notice. This audit does not decide those
+questions. Every input must explicitly set ``relief_basis`` to
+``assume_no_relief_for_illustration``. Missing, pending or claimed relief is rejected
+before finance runs. Existing version 1.0 custom inputs must be reviewed and
+migrated; no silent default is supplied. The reference illustration retains its
+published numerical inputs, with an explicit modelling assumption of no relief.
+Outputs mark ``liability_determined`` false. The INR4,207,500 result is conditional
+arithmetic before relief, not a payable invoice. No exemption or zero-penalty
+conclusion is inferred when a case is blocked.

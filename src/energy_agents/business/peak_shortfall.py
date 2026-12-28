@@ -43,8 +43,8 @@ def quantity(value):
 def validate(c):
     if c["classification"] == "published_illustration" and c != reference_case():
         raise ValueError("Modified illustrations must be labelled synthetic")
-    if c["version"] != "1.0" or c["currency"] != "INR":
-        raise ValueError("Require version 1.0 and INR")
+    if c["version"] != "1.1" or c["currency"] != "INR":
+        raise ValueError("Require version 1.1 and INR")
     if c["classification"] not in {"published_illustration", "synthetic"}:
         raise ValueError("Live settlement not supported")
     if c["evidence"] != data_file("evidence") or c["settlement_verified"] is not False:
@@ -53,6 +53,8 @@ def validate(c):
         raise ValueError("Identify case and horizon")
     if quantity(c["tariff_inr_kwh"]) <= 0:
         raise ValueError("Positive tariff required")
+    if c.get("relief_basis") != "assume_no_relief_for_illustration":
+        raise ValueError("Relief claims or unresolved applicability require human review")
     rows = c["months"]
     if not isinstance(rows, list) or not 1 <= len(rows) <= 1200:
         raise ValueError("Require monthly buyer rows")
@@ -98,6 +100,8 @@ def audit(c):
         "penalty_inr": str(exact),
         "incorrect_period_pooling_inr": str(pooled),
         "pooling_understatement_inr": str(exact - pooled),
+        "relief_basis": c["relief_basis"],
+        "liability_determined": False,
         "settlement_verified": False,
         "dispatch_authorized": False,
         "llm_executed": False,
@@ -105,7 +109,8 @@ def audit(c):
         "llm_cost": None,
         "llm_latency_seconds": None,
         "limitations": [
-            "Illustrative arithmetic, not an invoice or realised savings.",
+            "Illustrative arithmetic before any contractual relief; not determined liability.",
+            "PPA 4.4.4 relief and article 11 eligibility/notice are not adjudicated.",
             "No hourly schedule, metering, exclusions, tax or other penalties verified.",
             "Tariff is an assumption, not an auction award.",
             "Recomputation is not independent review.",

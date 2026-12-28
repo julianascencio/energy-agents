@@ -15,7 +15,7 @@ from energy_agents.business.peak_shortfall import audit, reference_case, run_wor
 c = reference_case()
 r = audit(c)
 assert run_workflow(c)["results"]["check"]["report"] == r
-print("Published illustration, not realised loss or savings")
+print("Published illustration, no relief assumed; not determined liability")
 print("Correct monthly penalty INR:", r["penalty_inr"])
 print("Incorrect annual pooling INR:", r["incorrect_period_pooling_inr"])
 fig, axes = plt.subplots(1, 2, figsize=(11, 4))

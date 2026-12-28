@@ -9,5 +9,12 @@
   "ppa_sha256": "8fe07de29146ed2ed8c43f2d8fd4def1b03f77e8cc92d48947cd0de2c2784127",
   "ppa_section": "4.4.1(b)",
   "publication_date": "2026-12-07",
-  "review_date": "2026-12-08"
+  "review_date": "2026-12-08",
+  "ppa_reviewed_sections": [
+    "4.4.1(b)",
+    "4.4.4",
+    "11.3",
+    "11.4",
+    "11.5"
+  ]
 }
