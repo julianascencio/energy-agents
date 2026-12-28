@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "case_id": "synthetic-agnes-storage",
+  "classification": "synthetic",
+  "currency": "EUR",
+  "topology": "solely_grid_connected_storage",
+  "cash_basis": "flat_nominal_year_end",
+  "exemption_verified": false,
+  "evidence": {
+    "version": "1.0",
+    "classification": "primary_regulatory_decision",
+    "decision_date": "2026-12-22",
+    "press_publication_date": "2026-12-23",
+    "notification_date": "2027-01-01",
+    "financing_fees_start": "2029-01-01",
+    "retrieved_on": "2026-12-23",
+    "procedure_url": "https://www.bundesnetzagentur.de/1059162",
+    "decision_url": "https://www.bundesnetzagentur.de/DE/Beschlusskammern/1_GZ/GBK-GZ/2025/GBK-25-01-1x3_AgNes/Downloads/FL-AgNes_DE_DL_BF.pdf?__blob=publicationFile&v=5",
+    "decision_sha256": "5e65423d0d493a5f35a79fb4f32b57f22beec4becb149793eddd60ec6631be3f",
+    "press_url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html",
+    "reviewed_scope": [
+      "Tenor 1.2, 2(4), 10.1, 17.6 and 21",
+      "Reasons paragraphs 388-389 and 921-926"
+    ],
+    "rules": {
+      "ordinary_orders_minimum_share": "0.5",
+      "exit_loss_strong_indicator_share": "0.25",
+      "lower_loss_is_not_automatic_rejection": true,
+      "orders_before": "2027-01-01",
+      "evidence_due": "2027-03-31",
+      "basis": "contracted withdrawal capacity; standalone storage only"
+    },
+    "rate_evidence": "Press estimate 4-7 EUR/kW/year initially, not a fixed tariff. 5.5 midpoint and flat future rates are assumptions.",
+    "unverified": [
+      "customer contracts",
+      "remaining statutory exemption conditions",
+      "network-operator determination",
+      "future annual tariffs",
+      "dynamic fees"
+    ]
+  },
+  "valuation_year": 2028,
+  "first_fee_year": 2029,
+  "years": 15,
+  "discount_rate": "0.08",
+  "contracted_withdrawal_mw": "50",
+  "contracted_feed_in_mw": "70",
+  "assumed_rates_eur_kw_year": [
+    "4",
+    "5.5",
+    "7"
+  ],
+  "investment": {
+    "component_investment_eur": "20000000",
+    "binding_orders_eur": "11000000",
+    "binding_orders_date": "2026-12-20",
+    "exit_loss_eur": "4000000",
+    "evidence_refs": {
+      "orders": "synthetic:orders-001",
+      "cost_basis": "synthetic:component-costs-001",
+      "loss": "synthetic:exit-loss-001"
+    }
+  },
+  "trading_assumptions": {
+    "grid_charge_mwh_per_cycle": "100",
+    "equivalent_cycles_per_day": "1",
+    "round_trip_efficiency": "0.9",
+    "availability": "0.95",
+    "annual_capacity_retention": "0.98"
+  }
+}

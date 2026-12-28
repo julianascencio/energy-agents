@@ -34,16 +34,26 @@ scripted tool counts with clearly separated published observations.
    campus_team
    vppa_basis
    nonfirm_service
+   availability_exposure
+   cserc_sizing
+   capacity_availability
+   nomination_exposure
    peak_shortfall
+   rtp_allocation
+   agnes_storage
    shared_connection
    firm_supply
    correlation_cost
    heat_reuse
    guarantee_liquidity
    preferred_equity
+   pv_control_release
    export_credit
+   stc_quote
 
+   italy_capacity
    auction_revenue
+   storage_tariff
    storage_bid
    benefit_sharing
    completion_budget
@@ -53,6 +63,7 @@ scripted tool counts with clearly separated published observations.
    transformer_procurement
    bridge_power
    bess_business
+   tolling_waterfall
    gallery/index
    api
    literature

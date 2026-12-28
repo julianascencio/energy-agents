@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "case_id": "synthetic-installer-march-april-2027",
+  "as_of": "2026-12-12",
+  "currency": "AUD",
+  "classification": "synthetic",
+  "proposal_acknowledged": true,
+  "eligibility": "unverified",
+  "date_basis": "assumed_installation_and_certification_same_date",
+  "quote_basis": "fixed_customer_net_price_installer_bears_stc_change",
+  "evidence_id": "au-battery-stc-20261211-v1",
+  "assumed_net_aud_per_stc": "38",
+  "review_cost_aud_per_installation": "50",
+  "assumed_recovery_fraction": "0.5",
+  "quotes": [
+    {
+      "id": "march-20",
+      "usable_kwh": "20",
+      "certified_on": "2027-03-15",
+      "installations": 10
+    },
+    {
+      "id": "april-28",
+      "usable_kwh": "28",
+      "certified_on": "2027-04-15",
+      "installations": 5
+    },
+    {
+      "id": "april-50",
+      "usable_kwh": "50",
+      "certified_on": "2027-04-15",
+      "installations": 2
+    }
+  ]
+}

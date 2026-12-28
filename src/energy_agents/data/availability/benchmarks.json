@@ -1,0 +1,35 @@
+[
+  {
+    "country": "DE",
+    "plant_tech": "CCGT",
+    "period_key": "ALL",
+    "n_units": "30",
+    "wFOF": "0.0119",
+    "wEFOF": "0.0240",
+    "N_FO": "609",
+    "TOT_FO_h": "27277",
+    "RR_fo_h": "0.0223"
+  },
+  {
+    "country": "ES",
+    "plant_tech": "CCGT",
+    "period_key": "ALL",
+    "n_units": "61",
+    "wFOF": "0.0748",
+    "wEFOF": "0.0807",
+    "N_FO": "4523",
+    "TOT_FO_h": "414414",
+    "RR_fo_h": "0.0109"
+  },
+  {
+    "country": "FR",
+    "plant_tech": "CCGT",
+    "period_key": "ALL",
+    "n_units": "13",
+    "wFOF": "0.0290",
+    "wEFOF": "0.0315",
+    "N_FO": "1425",
+    "TOT_FO_h": "31984",
+    "RR_fo_h": "0.0446"
+  }
+]

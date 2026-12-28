@@ -1,0 +1,23 @@
+{
+  "repository": "julianascencio/energy-data-insights",
+  "commit": "f4751cccf55ce444e965657841b8e10d517d6436",
+  "inspected_at": "2026-12-16",
+  "path": "methods/src/energy_methods/bess_service_envelope.py",
+  "blob_sha": "c3d2936e718bb7f30546aa5a15910c92230f1b54",
+  "source_sha256": "0653d403fe530320e2d8f517d055ba1fb3c81ad86343e16222a707fa29cec2dd",
+  "dependency": "Optional energy-methods 0.1.1, Python 3.12+; existing requirements/operations.txt pins wheel SHA256. Standard-library method only; install wheel with --no-deps. Core offline screen requires Python 3.11+ and no EDI.",
+  "capability": "screen_bess_service: constant AC power from declared energy, SOC window and efficiency",
+  "adapter": "Explicit optional two-hour physical diagnostic for the worked-example sizing recipe; energy is ASSUMED DC nameplate, full initial SOC, 10% reserve, 95% efficiency. These are synthetic inputs, not CSERC requirements. Does not determine compliance or procurement.",
+  "execution": "Only --edi and integration tests execute the pinned EDI function. Core audit is offline and key-free.",
+  "licensing": "Upstream methods metadata declares LicenseRef-ASVA-Noncommercial-1.0; a commercial offering would require appropriate upstream rights. No upstream source is vendored.",
+  "not_reused": [
+    {
+      "path": "methods/src/energy_methods/hybrid_dispatch.py",
+      "reason": "Demand-following greedy dispatch does not audit an externally supplied AC schedule at a shared import/export meter."
+    },
+    {
+      "path": "methods/src/energy_methods/bess_merchant_finance.py",
+      "reason": "Long-horizon cashflow model does not resolve hourly meter collisions. No duplication of its finance calculations."
+    }
+  ]
+}

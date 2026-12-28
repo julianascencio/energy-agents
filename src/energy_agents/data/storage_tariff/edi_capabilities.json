@@ -1,0 +1,21 @@
+{
+  "repository": "julianascencio/energy-data-insights",
+  "commit": "f4751cccf55ce444e965657841b8e10d517d6436",
+  "path": "methods/src/energy_methods/wind_project_finance.py",
+  "git_blob": "df867d3fcbcb12d7a597a141bb6a36e1731f26f0",
+  "source_sha256": "cac41a69ecb6e29ca8ada167e358f975d7aa1260ca4f0bfb8388529860461da3",
+  "symbol": "constant_annual_debt_payment",
+  "distribution": "energy-methods==0.1.1",
+  "wheel_sha256": "6ba0ac68e117de475458cf1c0d45ca3603813ab2f8bfe1e6769218245e89ae31",
+  "runtime": "Python >=3.12; selected module stdlib-only; --no-deps installation of pinned wheel",
+  "adapter": "edi_crosscheck invokes USD 1 principal to obtain a dimensionless annual repayment factor and then multiplies by explicitly INR principal. No FX rate or wind/merchant model reuse.",
+  "licensing": "EDI is ASVA Noncommercial 1.0; commercial use requires separate written rights. No EDI source is vendored or relicensed.",
+  "other_inspected": [
+    {
+      "path": "methods/src/energy_methods/bess_merchant_finance.py",
+      "git_blob": "993330daa80b50c66805b555f7e519baaf9bfe23",
+      "decision": "Not executed: EUR merchant revenue and monthly debt timing differ from the fixed INR tariff and annual debt assumptions."
+    }
+  ],
+  "scope": "Two source modules plus package metadata and license; not an exhaustive catalogue. Discovery is not execution; see edi_execution.json."
+}

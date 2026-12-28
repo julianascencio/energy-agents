@@ -1,0 +1,16 @@
+{
+  "repository": "julianascencio/energy-data-insights",
+  "commit": "f4751cccf55ce444e965657841b8e10d517d6436",
+  "inspected_on": "2026-12-27",
+  "scope": "Focused finance capability catalogue; not a whole-repository audit",
+  "entries": [
+    {"path": "methods/src/energy_methods/wind_project_finance.py", "blob_sha": "df867d3fcbcb12d7a597a141bb6a36e1731f26f0", "capability": "Annual USD revenue and level annual debt cover", "decision": "Not suitable for signed hourly EUR nomination settlement; no debt in this case"},
+    {"path": "methods/src/energy_methods/bess_merchant_finance.py", "blob_sha": "993330daa80b50c66805b555f7e519baaf9bfe23", "capability": "Annual EUR BESS contribution and monthly debt repayment", "decision": "Nonnegative captured-margin assumptions do not represent negative supplier contribution or signed deviations; no battery modeled"}
+  ],
+  "version": "energy-methods 0.1.1; Python >=3.12",
+  "dependencies": "Upstream package has scientific dependencies; no EDI dependency installed or executed by this case",
+  "license": "LicenseRef-ASVA-Noncommercial-1.0; separate written permission required for commercial use",
+  "adapter": "data_file('edi_capabilities') exposes a bounded metadata catalogue only",
+  "execution": false,
+  "local_reuse": "Existing project_finance_analyst, orchestrator, tandem.digest, vppa.reconcile_vppa. vppa_crosscheck executes algebra-only L*M - N*(M-K), with zero fees and identical nominated profiles; this is not physical supply, a VPPA recommendation, EDI execution or independent review."
+}

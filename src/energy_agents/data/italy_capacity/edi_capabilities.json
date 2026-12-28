@@ -1,0 +1,12 @@
+{
+  "repository": "julianascencio/energy-data-insights",
+  "commit": "f4751cccf55ce444e965657841b8e10d517d6436",
+  "path": "methods/src/energy_methods/bess_service_envelope.py",
+  "blob_sha": "c3d2936e718bb7f30546aa5a15910c92230f1b54",
+  "module_sha256": "0653d403fe530320e2d8f517d055ba1fb3c81ad86343e16222a707fa29cec2dd",
+  "reviewed_on": "2026-12-24",
+  "execution": false,
+  "adapter": "edi_service_screen: explicit opt-in, hash-pinned screen_bess_service with DC MWh, SOC and discharge efficiency. Separate physical upper bound; never changes the regulatory CDP or certifies eligibility.",
+  "dependencies": "Python >=3.12; optional energy-methods==0.1.1 from hashed requirements/operations.txt; core Python >=3.11 stdlib only.",
+  "licensing": "Upstream LicenseRef-ASVA-Noncommercial-1.0; commercial use requires appropriate rights; no upstream code vendored."
+}

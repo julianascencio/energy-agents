@@ -1,0 +1,65 @@
+{
+  "version": "1.0",
+  "case_id": "synthetic-standalone-storage-2027",
+  "classification": "synthetic",
+  "currency": "EUR",
+  "asset_type": "standalone_storage",
+  "basis": "complete_annual_stress_hour_histogram_net_power_minus_declared_unavailability",
+  "actual_award_verified": false,
+  "other_obligations_included": false,
+  "year": 2027,
+  "net_capacity_mw": "25",
+  "awarded_firm_mw": "20",
+  "own_award_eur_per_firm_mw_year": "60000",
+  "auction_mean_eur_per_firm_mw_year": "50000",
+  "stress_bins": [
+    {
+      "id": "partially_available",
+      "hours": 380,
+      "declared_unavailable_mw": "3",
+      "dispatched_mw": "5"
+    },
+    {
+      "id": "unavailable",
+      "hours": 58,
+      "declared_unavailable_mw": "25",
+      "dispatched_mw": "0"
+    }
+  ],
+  "evidence": {
+    "verified_on": "2026-12-22",
+    "procedure": {
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26905",
+      "resolution_date": "2026-11-27",
+      "publication_date": "2026-12-22",
+      "effective_date": "2026-12-23",
+      "pdf_url": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26905.pdf",
+      "pdf_sha256": "4437b00c602c966e1ce635dac0e2cb85df8da47317c032841d3de6fa22694356",
+      "reviewed_partition": "P.O.17 sections 3, 4.1, 12 and 13: stress-hour definition, annual availability verification and settlement. Other sections not claimed fully reviewed."
+    },
+    "order": {
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19329",
+      "order_date": "2026-09-15",
+      "publication_date": "2026-09-17",
+      "pdf_url": "https://www.boe.es/boe/dias/2026/09/17/pdfs/BOE-A-2026-19329.pdf",
+      "pdf_sha256": "2c0021cec5fce211051347c76096e75ef032a0cffe4dada6cf045e552b519ece",
+      "reviewed_partition": "Articles 20, 24 and 27. Implementation limited to 20(1) and 27(a); no activation/test or disqualification calculation."
+    },
+    "observed_rule": "Standalone storage annual mean availability uses net power less declared unavailability in stress hours; Pinc=min(0,Pdisp-Psub); signed obligation=Pinc*auction_mean_price*1.2. Gross monthly remuneration uses own awarded price and awarded firm MW /12.",
+    "not_observed": [
+      "Awarded project, price, stress-hour schedule, plant performance, costs, or realised cash flow"
+    ]
+  },
+  "assumptions": [
+    "Entire hypothetical 2027 service year; 438 stress hours (5 percent), grouped into disjoint exhaustive synthetic bins. No real operator schedule.",
+    "20 firm MW is a stipulated award, not inferred from installed MW, MWh or a published firmness coefficient.",
+    "Own award price 60000 EUR/firm-MW/year differs from auction mean 50000. Both assumed.",
+    "Declared unavailability is stipulated; no assertion of physical battery energy sufficiency or operator acceptance."
+  ],
+  "limitations": [
+    "Only Article 27(a) availability exposure: tests, activation, disqualification, guarantees, other obligations and corrections excluded.",
+    "No taxes, operating costs, capex, debt, timing of actual payment or market revenue; result is not profit or total settlement.",
+    "Histogram validates arithmetic consistency, not chronology, data completeness, official notification, eligibility or legal applicability.",
+    "No field validation; no real auction or LLM execution. Human legal and technical review needed before any decision."
+  ]
+}
