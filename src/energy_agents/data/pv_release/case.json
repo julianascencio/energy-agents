@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "case_id": "synthetic-rooftop-control-release",
+  "classification": "synthetic",
+  "currency": "EUR",
+  "basis": "conditional_before_tax_no_discount",
+  "evidence": {
+    "id": "bundestag-735-26-parliamentary-scenario",
+    "reviewed_at": "2026-12-20",
+    "announcement_url": "https://www.bundesregierung.de/breg-de/aktuelles/eeg-novelle-netzpaket-strom-2448636",
+    "announcement_date": "2026-12-18",
+    "event_date": "2026-12-18",
+    "text_url": "https://dserver.bundestag.de/brd/2026/0735-26.pdf",
+    "text_date": "2026-12-11",
+    "text_sha256": "db474abee2d9544404e50ed3b4e44a121e06087c64674d72c758acb92d3c9631",
+    "status": "parliamentary_text_not_verified_promulgated_law_or_customer_eligibility",
+    "locators": [
+      "Article 1 item 12, section 9(2),(2b),(2c),(3), printed pages 9-10",
+      "Section 104, printed page 61: EU state-aid approval reservation"
+    ],
+    "limitations": [
+      "Synthetic hourly AC PV, coincident load, completion dates, net export value and incremental costs; no field validation.",
+      "Scenario implements a reviewed parliamentary text. Promulgation, final legal effect, aggregation and customer eligibility remain unverified.",
+      "Assumes one aggregated new-2027 rooftop installation, 3 to below 100 kW, no direct marketing, no plug-in or zero-export exemption.",
+      "Temporary cap release assumes meter, control equipment and successful operator test all complete. It does not certify those events.",
+      "The permanent 20 to below 100 kW cap remains after completion. Connection limit always applies. Other operator restrictions are not simulated.",
+      "Hourly averages can understate subhourly clipping. AC PV is already after inverter conversion; self-consumption precedes export clipping.",
+      "No batteries, load shifting, imports valuation, negative-price dispatch optimisation, taxes, financing or automatic annualisation.",
+      "Export value is an assumption, not a verified EEG tariff or entitlement. No realised benefit or payment approval is reported.",
+      "All incremental installation, coordination and recurring costs within the window must be supplied; no procurement or controls are available.",
+      "Same repeated synthetic day for the whole window is illustrative, not seasonal irradiance or yield forecasting."
+    ]
+  },
+  "scope": {
+    "new_2027_rooftop": true,
+    "single_aggregated_installation": true,
+    "direct_marketing": false,
+    "plug_in": false,
+    "zero_export": false,
+    "eligibility_verified": false,
+    "legal_effect_verified": false
+  },
+  "installed_kw": "18",
+  "connection_limit_kw": "18",
+  "assumed_export_value_eur_kwh": "0.07",
+  "incremental_cost_eur": "100",
+  "start": "2027-07-01T00:00:00+00:00",
+  "end": "2027-10-01T00:00:00+00:00",
+  "baseline": {
+    "meter_installed": "2027-08-01T00:00:00+00:00",
+    "control_installed": "2027-08-15T00:00:00+00:00",
+    "operator_test_passed": "2027-09-01T00:00:00+00:00"
+  },
+  "earlier": {
+    "meter_installed": "2027-06-20T00:00:00+00:00",
+    "control_installed": "2027-06-25T00:00:00+00:00",
+    "operator_test_passed": "2027-07-01T00:00:00+00:00"
+  },
+  "synthetic_daily_pv_kw": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "2",
+    "6",
+    "12",
+    "16",
+    "18",
+    "18",
+    "18",
+    "16",
+    "12",
+    "6",
+    "2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "synthetic_constant_load_kw": "2"
+}

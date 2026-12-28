@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "user_request": "Screen the annual forced-outage margin allowance for this large CCGT against historical country benchmarks; compare a full-outage-only baseline with equivalent forced outages including derating. Show assumptions, review cost and sensitivities. Do not trade or recommend dispatch.",
+  "roles": {
+    "evidence_contract": "Confirm pinned source, licence, country/technology, units and commercial assumptions. Reject unsupported assets and altered observed evidence.",
+    "finance": "Use only audit(case); report full-only and equivalent allowances, incremental budget exposure and review cost separately. Never label exposure as realised savings.",
+    "arithmetic_check": "Recompute and compare the entire report and input digest. Refuse stale or modified upstream output; recomputation is not independent review."
+  },
+  "input_schema": "Exact keys of case.json; decimal strings, country DE/ES/FR, CCGT only, capacity 100..2000 MW, horizon 1..8760 h, dispatch_fraction 0..1, factor_multiplier 0..2; evidence must equal pinned evidence.json.",
+  "allowed_tools": [
+    "validate",
+    "audit",
+    "edi_compatibility",
+    "verify_handoff"
+  ],
+  "forbidden": [
+    "network calls in workflow",
+    "trading",
+    "physical control",
+    "third-party contact"
+  ],
+  "handoffs": [
+    "evidence -> finance: exact frozen case",
+    "finance -> check: complete report and digest"
+  ],
+  "output_contract": "JSON report with EUR allowances, MWh equivalent exposure, assumptions, source, limitations, false permission/LLM flags and null unmeasured usage.",
+  "acceptance": [
+    "Pinned evidence unchanged",
+    "All quantities finite and bounded",
+    "Complete deterministic report reproduced",
+    "Sensitivity called a scenario, not confidence interval",
+    "No causal or field-validation claims"
+  ]
+}

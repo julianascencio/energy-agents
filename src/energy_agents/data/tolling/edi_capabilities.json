@@ -1,0 +1,25 @@
+{
+  "repository": "julianascencio/energy-data-insights",
+  "commit": "f4751cccf55ce444e965657841b8e10d517d6436",
+  "inspected_on": "2026-12-22",
+  "package": "energy-methods 0.1.1; Python >=3.12",
+  "adapter": "edi_context(): packaged source-derived metadata only",
+  "execution": false,
+  "dependencies": "Core screen is Python >=3.11 standard library; no EDI dependency or vendored source.",
+  "capabilities": [
+    {
+      "path": "methods/src/energy_methods/bess_merchant_finance.py",
+      "blob_sha": "993330daa80b50c66805b555f7e519baaf9bfe23",
+      "capability": "Merchant contribution and level debt-service screen",
+      "decision": "Not executed: annual nonnegative captured-margin assumptions do not implement a signed monthly financial swap or its settlement reference."
+    },
+    {
+      "path": "methods/src/energy_methods/metrics.py",
+      "blob_sha": "dfce2774f292893df10ced49924217285b34e195",
+      "capability": "Matching nonnegative energy prediction metrics",
+      "decision": "Not executed: filters negatives and measures energy, not signed monetary basis. Using it here would silently change the financial sample."
+    }
+  ],
+  "reuse": "Existing finance RoleSpec, orchestrator and input digest reused in energy-agents. No new role or duplicate physical dispatch model.",
+  "licensing": "EDI declares LicenseRef-ASVA-Noncommercial-1.0; any commercial use requires appropriate upstream rights. Metadata discovery is not model execution."
+}

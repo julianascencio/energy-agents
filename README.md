@@ -17,6 +17,19 @@ Reusable inputs, connectors, domain methods, bounded agent workflows and runnabl
 Documentation links become live after merging and enabling GitHub Pages with the
 **GitHub Actions** source. PR documentation builds are available as workflow artifacts.
 
+## Partial battery day-ahead swap screen
+
+Reconcile fixed payments, signed reference settlements and residual merchant exposure.
+The Thunder-inspired quarter is synthetic, advisory and offline/key-free.
+
+```bash
+energy-agents-tolling --output outputs/tolling
+```
+
+[Method and assumptions](docs/sphinx/source/tolling_waterfall.rst) ·
+[Runnable gallery](examples/business/plot_tolling_waterfall.py) ·
+[Case history](docs/cases/2026-12-22-tolling-waterfall.md)
+
 ## Shared solar and battery connection audit
 
 Compare supplied hybrid schedules at one import/export meter before relying on
@@ -513,3 +526,64 @@ interpretation gap; it does not create revenue or establish realised savings.
 Includes decimal rounding bounds, evidence-bound handoffs and a key-free gallery.
 See [method](docs/sphinx/source/auction_revenue.rst) and
 [case history](docs/cases/2026-12-05-auction-revenue.md).
+
+### Battery STC quote stress
+
+`energy-agents-stc-quote` audits synthetic installer exposure to Australia's
+11 December 2026 proposed battery-subsidy changes. The example identifies 425
+fewer certificates and AUD16,150 conditional margin exposure under explicit
+price/contract assumptions. Rules remain subject to regulations being made.
+See [method](docs/sphinx/source/stc_quote.rst),
+[gallery](examples/business/plot_stc_quote.py) and
+[case record](docs/cases/2026-12-12-stc-quote.md).
+
+### Forced-outage allowance screen
+
+`energy-agents-availability` compares full-only and partial-derating allowances using attributed historical CCGT benchmarks and synthetic EUR assumptions. See [case history](docs/cases/2026-12-14-availability.md). No field validation or investment recommendation.
+
+### Conditional captive-solar battery budget
+
+Run `energy-agents-cserc-sizing` for the CSERC illustration-versus-clause sizing audit.
+The 19/25 MWh scenarios retain unresolved notification and interpretation; costs are synthetic.
+[Case, evidence, prompts and reproduction](docs/cases/2026-12-16-cserc-sizing.md).
+
+### RTP fuel-credit reconciliation
+
+`energy-agents-rtp-allocation` runs a synthetic monthly accounting audit inspired by Georgia PSC Docket 57171. It separates actual/projected load allocations, true-ups and regulatory-balance entries from customer savings. See [case history](docs/cases/2026-12-18-rtp-allocation.md) and [gallery example](examples/business/plot_rtp_allocation.py). No live posting or tariff certification.
+
+
+### Rooftop PV control-completion screen
+
+`energy-agents-pv-release --output outputs/pv_release` runs an offline,
+conditional German rooftop-PV example inspired by the 18 December 2026 energy
+package. It compares all-three-prerequisite completion dates, retains permanent
+and connection caps, and reports synthetic EUR/kWh economics without claiming
+legal eligibility, a verified tariff or field benefits. See
+[case history](docs/cases/2026-12-20-pv-control-release.md) and
+[workflow documentation](docs/sphinx/source/pv_control_release.rst).
+
+### Spanish standalone-storage availability audit
+
+Run `energy-agents-capacity --output outputs/capacity` for an offline synthetic
+annual exposure audit prompted by Spain's 22 December 2026 P.O.17 publication.
+It separates available capacity from dispatch, annual averaging from hourly
+shortfall clipping, and own award price from auction mean price. The example's
+EUR54,794.52 availability deduction is modelled, not an actual settlement.
+See [workflow and limitations](docs/sphinx/source/capacity_availability.rst) and
+[case history](docs/cases/2026-12-22-capacity-availability.md).
+
+
+## AgNes storage financing-fee allowance
+
+Run `energy-agents-agnes --output outputs/agnes` for a synthetic standalone-storage
+evidence screen and fee allowance. At 50 MW and an assumed EUR5.50/kW/year, the
+2029–2043 allowance is EUR275,000/year (EUR2.354m PV at 8%). No exemption is granted.
+The optional `--edi` adapter executes pinned Energy Data Insights methods to express
+that allowance as an additional captured-margin hurdle.
+See [the case history](docs/cases/2026-12-23-agnes-storage.md) and
+[gallery source](examples/business/plot_agnes_storage.py) for evidence, assumptions,
+reproduction, permission boundaries and sensitivity.
+
+### Fixed storage tariff hurdles
+
+Run `energy-agents-storage-tariff --output outputs/storage_tariff` for a synthetic INR annual cash and equity hurdle screen inspired by December 2026 storage-finance research. The example detects cash shortfalls hidden by average-year coverage; no actual bid or bankability is certified. See [case history](docs/cases/2026-12-26-storage-tariff.md) and [workflow documentation](docs/sphinx/source/storage_tariff.rst).

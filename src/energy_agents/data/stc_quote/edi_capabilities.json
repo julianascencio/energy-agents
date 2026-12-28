@@ -1,0 +1,12 @@
+{
+  "repository": "julianascencio/energy-data-insights",
+  "commit": "f4751cccf55ce444e965657841b8e10d517d6436",
+  "inspected_on": "2026-12-12",
+  "path": "methods/src/energy_methods/hybrid_dispatch.py",
+  "capability": "simulate_hybrid: deterministic hourly renewable/storage balance in MW/MWh; not certificate entitlement or quote pricing.",
+  "catalogue_scope": "Reviewed current methods tree and hybrid_dispatch source; reused prior finance/service-envelope catalogue. No battery STC policy method identified in this scoped inspection.",
+  "execution": false,
+  "adapter": "edi_context returns packaged source-derived metadata only",
+  "dependencies": "Python >=3.11 standard library; no EDI dependency in this calculation.",
+  "decision": "Do not infer usable certified capacity from dispatch or execute irrelevant physical models. Reuse existing finance role, orchestrator and digest. A new small deterministic policy calculator is necessary; no new professional-role agent."
+}

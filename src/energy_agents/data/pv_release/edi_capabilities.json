@@ -1,0 +1,23 @@
+{
+  "repository": "julianascencio/energy-data-insights",
+  "commit": "f4751cccf55ce444e965657841b8e10d517d6436",
+  "inspected_at": "2026-12-20",
+  "adapter": "edi_context: returns versioned capability boundaries only; no imports, downloads, evaluation or source execution",
+  "execution": false,
+  "core_dependency": "Python >=3.11 standard library; existing Energy Agents orchestrator and finance role",
+  "upstream_version": "energy-methods 0.1.1, Python >=3.12; optional upstream methods have separate dependencies",
+  "licensing": "Upstream metadata declares LicenseRef-ASVA-Noncommercial-1.0. No upstream source vendored or executed; commercial upstream reuse requires suitable rights.",
+  "capabilities": [
+    {
+      "path": "methods/src/energy_methods/curtailment_screen.py",
+      "blob_sha": "b2d4aecb73f0b81076a57a301dbcefa86d6e8b23",
+      "use": "Aggregate published GWh reconciliation and hypothetical battery-recovery ceiling; not applicable to hourly rooftop meter-cap release. Not executed."
+    },
+    {
+      "path": "methods/src/energy_methods/metrics.py",
+      "blob_sha": "dfce2774f292893df10ced49924217285b34e195",
+      "use": "Matched actual/expected energy metrics; no actual observations here, so no prediction score or scientific comparison is produced. Not executed."
+    }
+  ],
+  "existing_reuse": "Energy Agents business.connection audits AC shared-meter battery schedules in AUD, but its source/contract is different; it is not misapplied to rooftop EUR/no-storage eligibility. Reuse orchestrator, digest and finance ROLE directly."
+}

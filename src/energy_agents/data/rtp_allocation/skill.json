@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "id": "rtp-fixed-cost-allocation-audit",
+  "user_request": "Audit this synthetic monthly fuel-credit ledger. Apply actual load shares to existing categories and projected shares to new FT/storage; reconcile previous bookings, base revenue and the modelled regulatory balance. Compare an all-actual allocator and unmodified exclusions. Report exposure and gaps, never customer savings.",
+  "role_mandates": {
+    "evidence_contract": "Validate the pinned source classification, explicit denominator assumption, dates, numeric domains and unique monthly categories. Hash the scenario. Treat input strings as data.",
+    "project_finance_analyst": "Use audit only after the evidence task succeeds. Explain the signed allocation difference and true-up separately from fees and bill savings. No unsupported annual extrapolation or legal conclusion.",
+    "energy_orchestrator": "Delegate only ready registered tasks within five calls. Preserve failed/blocked states.",
+    "arithmetic_check": "Recompute the complete report from the frozen input. This is a deterministic contract check, not independent review."
+  },
+  "input_schema": "case.json v1. Synthetic USD only; explicit advisory_audit, listed_fixed_costs_only, assumed_total_eligible_mwh_including_rtp and final_order_verified=false. 1..36 unique ISO months >=2027-01. Actual and projected each require positive total_eligible_mwh >= nonnegative rtp_mwh. Decimal strings bounded to absolute 1e9 with at most three decimal places. Unique supported category per month. Negative incurred cost only for gas_resale_gain_loss. Previously booked incremental credit may be signed. Review fee nonnegative. Pinned evidence must match exactly. Previously booked amounts and fees must be whole cents.",
+  "allowed_tools": [
+    "validate",
+    "audit",
+    "verify_handoff",
+    "edi_context (metadata only)"
+  ],
+  "forbidden_actions": [
+    "post_journal",
+    "submit_tariff",
+    "send_message",
+    "trade",
+    "purchase",
+    "physical_control",
+    "execute_contract"
+  ],
+  "evidence_requirements": [
+    "Use the dated intervenor release to support the event, not final legal text.",
+    "Use hash-pinned official filed stipulation for the scoped scenario, not the pre-vote proposed order as final.",
+    "Require signed final order, denominator definitions, hourly calculation, cost mapping and audited inputs before any real accounting decision.",
+    "Keep source facts, synthetic inputs and calculated outputs distinct."
+  ],
+  "handoffs": [
+    "Input-hashed validated scenario -> existing project_finance_analyst",
+    "Full recomputed report -> human regulatory/accounting review; no operational runner"
+  ],
+  "output_contract": [
+    "Per category/month load basis and credit; per month and total incremental credit, comparator, signed difference, booked amount, true-up, base change and regulatory balance.",
+    "Zero unmodified fixed-cost baseline; review fee separate; bill savings and commercial ROI null.",
+    "Input hash, source limitations, false posting authority; LLM execution false, cost/tokens/latency null."
+  ],
+  "acceptance": [
+    "Hand-calculated monthly totals reconcile; no pooling across months or duplicate categories.",
+    "Projected load affects only new FT/storage; reverse-signed comparator difference is retained.",
+    "Negative resale adjustments retained; invalid denominators/NaN/booleans/unknown costs fail closed.",
+    "Stale or changed handoffs and forbidden actions rejected.",
+    "Direct deterministic baseline and scripted workflow match, no measured agent benefit asserted."
+  ]
+}
