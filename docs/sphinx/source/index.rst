@@ -26,6 +26,7 @@ scripted tool counts with clearly separated published observations.
    industrial_flexibility
 
    commissioning_business
+   commissioning_revenue_start
 
    python_engineer
 

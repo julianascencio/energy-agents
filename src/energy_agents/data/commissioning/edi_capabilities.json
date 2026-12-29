@@ -1,0 +1,26 @@
+{
+  "repository": "julianascencio/energy-data-insights",
+  "commit": "dce537aa8a57357b907b66022c95cdd1e32437c0",
+  "inspected_on": "2026-12-29",
+  "scope": "Focused finance capability catalogue; unchanged finance blobs reused from 27 December checkpoint; wind finance source re-read.",
+  "entries": [
+    {
+      "path": "methods/src/energy_methods/wind_project_finance.py",
+      "blob_sha": "df867d3fcbcb12d7a597a141bb6a36e1731f26f0",
+      "capability": "Annual USD revenue and level annual debt cover",
+      "decision": "Annual USD model has no daily commissioning eligibility gate. Do not misuse annual revenue or debt cover for this EUR interval screen."
+    },
+    {
+      "path": "methods/src/energy_methods/bess_merchant_finance.py",
+      "blob_sha": "993330daa80b50c66805b555f7e519baaf9bfe23",
+      "capability": "Annual EUR BESS contribution and monthly debt repayment",
+      "decision": "Monthly debt and annual BESS contribution do not supply a daily contract start gate. No battery or debt modeled."
+    }
+  ],
+  "version": "energy-methods 0.1.1; Python >=3.12",
+  "dependencies": "Upstream package has scientific dependencies; no EDI dependency installed or executed by this case",
+  "license": "LicenseRef-ASVA-Noncommercial-1.0; separate written permission required for commercial use",
+  "adapter": "energy_agents.commissioning.edi_context returns packaged metadata only; no network, dependency loading or method execution",
+  "execution": false,
+  "local_reuse": "commissioning.schedule, rank_acceleration and run_commissioning_agent; existing Project Controls Engineer and provider adapter"
+}

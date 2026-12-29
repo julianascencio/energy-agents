@@ -25,6 +25,7 @@ jobs:
       - run: energy-agents-flex --output outputs/industrial_flexibility
 
       - run: energy-agents-commissioning --output outputs/wind_commissioning
+      - run: energy-agents-commissioning --case revenue-start --output outputs/revenue_start
 
       - run: energy-agents-bess --output outputs/bess_saturation
 

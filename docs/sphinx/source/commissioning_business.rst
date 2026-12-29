@@ -154,3 +154,8 @@ Tests include hand-checked economics, a shifting bottleneck, zero-benefit tasks,
 cycle and missing-dependency rejection, minimum durations, exclusive alternatives,
 budget limits, negative prices, context isolation, forbidden actions and repeatable
 exports. Local contract replay is not independent scientific verification.
+
+For projects whose PPA starts later than physical completion, see
+:doc:`commissioning_revenue_start`. The original wind fixture retains its explicit
+ungated assumption; supply a provenance-backed gate before interpreting it as
+contract-eligible contribution.
