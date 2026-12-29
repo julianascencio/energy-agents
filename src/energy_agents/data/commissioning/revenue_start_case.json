@@ -1,0 +1,58 @@
+{
+  "case_id": "2026-12-29-commissioning-revenue-start",
+  "evidence_kind": "synthetic_schedule_and_economics",
+  "news": {
+    "publisher": "Fervo Energy",
+    "publication_date": "2026-12-28",
+    "event_date": "2026-12-23",
+    "url": "https://ir.fervoenergy.com/news-releases/news-release-details/fervo-energy-hits-another-landmark-milestone-cape-station",
+    "context": "Issuer reports early COD on 23 December and PPA revenue starting 1 January 2027. Motivation only; no project economics inferred.",
+    "verification": "Primary issuer announcement read 29 December 2026; issuer-reported independent testing was not independently audited here."
+  },
+  "economics": {
+    "power_mw": 10,
+    "capacity_factor": 0.9,
+    "availability": 1,
+    "price_eur_per_mwh": 70,
+    "variable_cost_eur_per_mwh": 10,
+    "budget_eur": 50000
+  },
+  "revenue_gate": {
+    "start_day": 30,
+    "evidence_kind": "synthetic_assumption",
+    "reference": "Illustrative gate at day 30 from the same arbitrary day-zero as every schedule task; not a Fervo contract input.",
+    "interpretation": "One revenue stream begins at the later of completed commissioning and the gate; no early test-energy sales or other payments are valued."
+  },
+  "tasks": [
+    {
+      "id": "mechanical_completion",
+      "duration_days": 14,
+      "minimum_days": 14,
+      "dependencies": []
+    },
+    {
+      "id": "commissioning",
+      "duration_days": 16,
+      "minimum_days": 7,
+      "dependencies": [
+        "mechanical_completion"
+      ]
+    }
+  ],
+  "options": [
+    {
+      "id": "extra_commissioning_crew",
+      "task": "commissioning",
+      "new_duration_days": 7,
+      "cost_eur": 50000
+    }
+  ],
+  "limitations": [
+    "All schedule durations, capacity, generation, prices, costs and gate offsets are synthetic; no Fervo cash-flow estimate or field validation.",
+    "Elapsed days use a shared origin; no timezone, settlement-calendar or leap-day conversion is performed.",
+    "Engineering feasibility and full test scope require qualified human acceptance; the minimum duration is an assumption, not a waived test.",
+    "Only constant expected contribution in the interval brought forward is valued; early test-energy, merchant sales, financing carry, penalties, tax and discounting are excluded.",
+    "The gate is assumed fixed for both schedules with no contract-end change; physical energy potential is not automatically paid energy.",
+    "This is an advisory pre-contract screen; contract reference metadata is not authenticated legal entitlement."
+  ]
+}

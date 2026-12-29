@@ -19,13 +19,53 @@ ROLE = RoleSpec(
     "rank_acceleration",
     "schedule_screen",
     "Respect minimum durations and budget; compare complete packages, retaining no-action baseline.",
-    technology="wind",
+    technology="cross_technology",
     authority="advisory_only",
 )
 
 
 def reference_case():
     return json.loads(files("energy_agents").joinpath("data/commissioning/case.json").read_text())
+
+
+def revenue_start_case():
+    """Synthetic commissioning scenario; news is context, never a project cash forecast."""
+    return json.loads(
+        files("energy_agents").joinpath("data/commissioning/revenue_start_case.json").read_text()
+    )
+
+
+def edi_context():
+    """Bounded, offline metadata adapter; does not execute EDI or retrieve contracts."""
+    return json.loads(
+        files("energy_agents").joinpath("data/commissioning/edi_capabilities.json").read_text()
+    )
+
+
+def revenue_gate(case):
+    """Require provenance for an explicit gate; retain the legacy ungated assumption."""
+    if "revenue_gate" not in case:
+        return {
+            "start_day": 0,
+            "evidence_kind": "legacy_ungated_assumption",
+            "reference": "No gate supplied: contribution is assumed eligible at completion.",
+            "interpretation": "Verify contract eligibility before using this screen commercially.",
+        }
+    gate = case["revenue_gate"]
+    if not isinstance(gate, dict) or set(gate) != {
+        "start_day",
+        "evidence_kind",
+        "reference",
+        "interpretation",
+    }:
+        raise ValueError("Revenue gate requires start_day and complete evidence metadata")
+    number(gate["start_day"], "revenue gate start_day", minimum=0)
+    if gate["evidence_kind"] not in ("synthetic_assumption", "user_supplied_contract"):
+        raise ValueError("Revenue gate evidence must be explicitly classified")
+    for key in ("reference", "interpretation"):
+        if not isinstance(gate[key], str) or not gate[key].strip():
+            raise ValueError("Revenue gate reference and interpretation required")
+    return deepcopy(gate)
 
 
 def number(value, name, *, minimum=None, maximum=None):
@@ -73,6 +113,7 @@ def validate(case):
     for key in ("capacity_factor", "availability"):
         number(e[key], key, minimum=0, maximum=1)
     number(e["price_eur_per_mwh"], "price")  # negative prices remain valid
+    revenue_gate(case)
     schedule(tasks)  # reject cycles before running any package
 
 
@@ -101,6 +142,8 @@ def rank_acceleration(case):
     """Enumerate feasible option packages, including no action; no greedy double counting."""
     validate(case)
     baseline = schedule(case["tasks"])
+    gate = revenue_gate(case)
+    baseline_revenue_start = max(baseline["completion_day"], gate["start_day"])
     e = case["economics"]
     daily_energy = e["power_mw"] * e["capacity_factor"] * e["availability"] * 24
     daily_margin = daily_energy * (e["price_eur_per_mwh"] - e["variable_cost_eur_per_mwh"])
@@ -115,20 +158,27 @@ def rank_acceleration(case):
                 continue
             plan = schedule(case["tasks"], {o["task"]: o["new_duration_days"] for o in options})
             days = baseline["completion_day"] - plan["completion_day"]
+            revenue_start = max(plan["completion_day"], gate["start_day"])
+            eligible_days = baseline_revenue_start - revenue_start
             packages.append(
                 {
                     "options": sorted(o["id"] for o in options),
                     "schedule": plan,
                     "days_saved": days,
+                    "revenue_start_day": revenue_start,
+                    "revenue_eligible_days_saved": eligible_days,
                     "cost_eur": cost,
                     "additional_energy_mwh": days * daily_energy,
-                    "gross_contribution_eur": days * daily_margin,
-                    "net_benefit_eur": days * daily_margin - cost,
+                    "revenue_eligible_energy_mwh": eligible_days * daily_energy,
+                    "gross_contribution_eur": eligible_days * daily_margin,
+                    "net_benefit_eur": eligible_days * daily_margin - cost,
                 }
             )
     packages.sort(key=lambda p: (-p["net_benefit_eur"], p["cost_eur"], p["options"]))
     return {
         "baseline": baseline,
+        "revenue_gate": gate,
+        "baseline_revenue_start_day": baseline_revenue_start,
         "packages": packages,
         "recommended_package": packages[0],
         "daily_energy_mwh": daily_energy,
@@ -201,8 +251,8 @@ def run_commissioning_agent(case, planner=None, *, max_calls=2):
     return result
 
 
-def export(output):
-    case = reference_case()
+def export(output, case=None):
+    case = deepcopy(case) if case is not None else reference_case()
     run = run_commissioning_agent(case)
     sensitivity = []
     for price in (50, 75, 100):
@@ -218,7 +268,29 @@ def export(output):
         "live_llm": "not_run",
         "llm_cost": None,
         "realised_savings": None,
+        "llm_tokens": None,
+        "llm_latency_seconds": None,
     }
+    if "revenue_gate" in case:
+        ungated = deepcopy(case)
+        del ungated["revenue_gate"]
+        report["ungated_counterfactual"] = rank_acceleration(ungated)
+        report["counterfactual_warning"] = "Ignoring eligibility is not an achievable benefit."
+        report["gate_sensitivity"] = []
+        baseline_day = report["run"]["reports"]["screen"]["baseline"]["completion_day"]
+        for day in sorted(
+            {0, max(0, baseline_day - 9), max(0, baseline_day - 5), baseline_day, baseline_day + 5}
+        ):
+            changed = deepcopy(case)
+            changed["revenue_gate"].update(
+                start_day=day,
+                evidence_kind="synthetic_assumption",
+                reference="What-if gate sensitivity, not a contractual amendment",
+            )
+            report["gate_sensitivity"].append(
+                {"start_day": day, "screen": rank_acceleration(changed)}
+            )
+        report["edi_context"] = edi_context()
     output = Path(output)
     output.mkdir(parents=True, exist_ok=True)
     manifest = {}
@@ -233,8 +305,9 @@ def export(output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", default="outputs/wind_commissioning")
+    parser.add_argument("--case", choices=("wind", "revenue-start"), default="wind")
     args = parser.parse_args()
-    report = export(args.output)
+    report = export(args.output, revenue_start_case() if args.case == "revenue-start" else None)
     if not report["run"]["success"] or not report["baseline_parity"]:
         raise SystemExit("Validation failed")
     print(json.dumps(report["run"]["reports"]["screen"]["recommended_package"], indent=2))
